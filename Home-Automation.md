@@ -10,10 +10,10 @@ Temp place holder for Home Automation hardware.
 
 ### Lights
 
+### Light Switches
+
 ### Security Sensors
 
 ### Smart Speakers
-
-### Light Switches
 
 ### Water Leak
