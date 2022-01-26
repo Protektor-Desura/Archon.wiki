@@ -1,4 +1,4 @@
-Archon is a server to manage everything in your home, while at the same time helping you to removed everything from the cloud and protect your family's privacy at the same time. Archon uses all open source software to allow you or anyone else to audit the software and see exactly what all the software is doing without hiding anything. A majority of the software will be installed via docker to make it easier to manage everything using the docker web interface Portainer.
+Archon is a server to manage everything in a home, while at the same time helping to removed everything from the cloud and protect a family's privacy at the same time. Archon uses all open source software to allow anyone to audit the software and see exactly what all the software is doing without hiding anything. A majority of the software will be installed via docker to make it easier to manage everything using the docker web interface Portainer.
 
 Archon is made up of the follow:
 
