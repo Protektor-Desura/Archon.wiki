@@ -52,5 +52,6 @@ Archon is made up of the follow:
 * Unmanic
 * VPN
 * Watchtower
+* WireGuard
 * [[ZeroTier]]
 
