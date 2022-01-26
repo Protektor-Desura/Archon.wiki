@@ -8,4 +8,6 @@ Temp placeholder for Network Hardware.
 ## TV Tuner
 * [Silicon Dust HDHomeRun](https://www.silicondust.com/product/hdhomerun-flex-4k/)
 
-## Wifi Router
+## Router
+* [Open Mesh](https://www.open-mesh.org/projects/open-mesh/wiki)
+* [OpenWRT](https://www.surfboard.com/products/cable-modems/sb8200/)
