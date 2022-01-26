@@ -1,5 +1,8 @@
 Temp placeholder for Network Hardware.
 
+## Cable Modem
+* [ARRIS SURFboard SB8200](https://www.surfboard.com/products/cable-modems/sb8200/)
+
 ## Switch
 
 ## TV Tuner
