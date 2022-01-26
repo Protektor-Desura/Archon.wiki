@@ -15,7 +15,6 @@ Archon is made up of the follow software packages:
 * AMTD (Automated Movie Trailer Download)
 * AMVD (Automated Music Video Download)
 * ARM (Automatic Ripping Machine)
-* Barcode Buddy
 * Bazarr
 * Beets
 * Calibre
