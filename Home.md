@@ -7,7 +7,7 @@ Archon is made up of the follow software packages:
 * [[Firefly III]]
 * [[Grocy]]
 * [[Home Assistant]]
-* NextCloud
+* [[NextCloud]]
 * Steam Headless
 
 ### Support Software
