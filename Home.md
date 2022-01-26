@@ -8,7 +8,7 @@ Archon is made up of the follow software packages:
 * [[Grocy]]
 * [[Home Assistant]]
 * [[NextCloud]]
-* Streaming Game Server
+* [[Streaming Game Server]]
 
 ### Support Software
 * AMD (Automated Music Download)
