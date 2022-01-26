@@ -36,6 +36,7 @@ Archon is made up of the follow:
 * jellysub (Jellyfin Subsonic)
 * Lidarr
 * Mylar3
+* Nginx
 * Nginx Proxy Manager
 * nzbget
 * nzbhydra2
