@@ -1,0 +1,12 @@
+When we discuss a server one of the things to keep in mind is to try and support as much open source software and hardware as possible with full support in Linux. We avoid using [Microsoft Windows](https://www.microsoft.com/en-us/windows/) and [Apple MacOS](https://www.apple.com/macos/) because both are proprietary and will try and lock customers in their ecosystem and them using data from us to make us a product they sell to others.
+
+Linux has the advantage that we are not locked in to a specific vendor and we can run most of the software created for [Apple MacOS](https://www.darlinghq.org/), [Microsoft DOS](https://www.dosbox.com/), [Microsoft Windows](https://www.winehq.org/) and [Google Android](https://anbox.io/). It is even possible to play games that were originally written for Microsoft Windows using a special version of [WINE](https://www.winehq.org/) called [Proton](https://github.com/ValveSoftware/Proton) and [Proton GE](https://github.com/GloriousEggroll/proton-ge-custom) that has been tuned for playing games.
+
+It is recommended that [AMD](https://www.amd.com/en) be used for the CPU of the server. There is nothing wrong with [Intel](https://www.intel.com/) but given the issues in 2020 and still on going for finding and buying a graphics card. Getting a graphic card for your server is not going to be cheap, assuming you can even fine one, and the Intel CPUs that have an integrated graphics chip (APU) do not perform as well as AMD. The other issue is that Nvidia has not been a good supporter of the open source community and in fact their drivers are not open source and many of the features of their video cards are not always available under Linux. In 2021 NVidia is still behind in supporting Wayland, which most Linux distributions have move to for their graphic users interface. It is for these reasons that even Linus, the creator of Linux, does [not](https://www.youtube.com/watch?v=_36yNWw_07g) [recommend](https://www.phoronix.com/scan.php?page=news_item&px=MTEyMTc) NVidia.
+
+## Server Parts
+* [AMD Ryzen 7 5700G](https://www.amd.com/en/products/apu/amd-ryzen-7-5700g) CPU
+* [ASUS ROG Strix B550-F](https://rog.asus.com/us/motherboards/rog-strix/rog-strix-b550-f-gaming-model/) Motherboard
+* 32GB (2x16GB) DDR4 DRAM 3300MHz to 3600MHz
+* [Samsung 970 EVO Plus SSD 1TB](https://www.samsung.com/us/computing/memory-storage/solid-state-drives/ssd-970-evo-plus-nvme-m-2-1-tb-mz-v7s1t0b-am/) SSD Drive
+* [ASUS BW-16D1HT](https://www.asus.com/us/Motherboards-Components/Optical-Drives/Internal-Blu-ray-Drive/BW16D1HT/) Blu-ray Drive
