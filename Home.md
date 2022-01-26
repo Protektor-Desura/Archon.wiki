@@ -4,10 +4,8 @@ Archon is made up of the follow:
 
 ### Hardware
 * [[Server]]
-* Router
-* Smart Home
-* Smart Speakers
-* Switch
+* [[Network]]
+* [[Home Automation]]
 
 ### Main Software
 * [[Jellyfin]]
