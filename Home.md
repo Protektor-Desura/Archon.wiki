@@ -11,7 +11,7 @@ Archon is made up of the follow software packages:
 * [[Streaming Game Server]]
 
 ### Support Software
-* AMD (Automated Music Download)
+* [[AMD]] (Automated Music Download)
 * AMTD (Automated Movie Trailer Download)
 * AMVD (Automated Music Video Download)
 * ARM (Automatic Ripping Machine)
