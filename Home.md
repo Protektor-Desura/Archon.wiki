@@ -2,7 +2,7 @@ Archon is a server to manage everything in your home, while at the same time hel
 
 Archon is made up of the follow software packages:
 
-**Main Software**
+### Main Software
 Jellyfin
 Firefly III
 Grocy
@@ -10,7 +10,7 @@ Home Assistant
 NextCloud
 Steam Headless
 
-**Support Software**
+### Support Software
 AMD (Automated Music Download)
 AMTD (Automated Movie Trailer Download)
 AMVD (Automated Music Video Download)
