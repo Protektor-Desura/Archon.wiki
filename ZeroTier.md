@@ -1,0 +1,1 @@
+[ZeroTier](https://www.zerotier.com/) combines the capabilities of VPN and SD-WAN, simplifying network management. One of the main advantages is that ZeroTier is [open source](https://github.com/zerotier/ZeroTierOne) allowing you to enjoy flexibility while avoiding costly hardware vendor lock in.
