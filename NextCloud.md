@@ -1,0 +1,1 @@
+[Nextcloud](https://nextcloud.com/) is a suite of client-server software for creating and using file hosting services. It is enterprise-ready with comprehensive support options. Being free and open-source software, anyone is allowed to install and operate it on their own private server devices. Nextcloud allows you to replace all your cloud services by hosting them yourself.
