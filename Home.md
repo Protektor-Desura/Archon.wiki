@@ -10,7 +10,7 @@ Archon is made up of the follow:
 ### Main Software
 * [[Jellyfin]]
 * [[Firefly III]]
-* FreePBX
+* [[FreePBX]]
 * [[Grocy]]
 * [[Home Assistant]]
 * [[NextCloud]]
