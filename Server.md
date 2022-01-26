@@ -8,6 +8,7 @@ When discussing a server one of the things to keep in mind is to try and support
 * [Samsung 970 EVO Plus SSD 1TB](https://www.samsung.com/us/computing/memory-storage/solid-state-drives/ssd-970-evo-plus-nvme-m-2-1-tb-mz-v7s1t0b-am/) SSD Drive
 * [ASUS BW-16D1HT](https://www.asus.com/us/Motherboards-Components/Optical-Drives/Internal-Blu-ray-Drive/BW16D1HT/) Blu-ray Drive
 * PCIe 1x to SATA Card 10 Port
+* Asterisk Card Tdm410p with 3 FXS + 1 FXO Ports
 * Rackmount Case CHENBRO RM21406-460 (2U and 6 hot swap drives and 1 5.25 space) 
 * Rackmount Case CHENBRO RM31408T-600 (3U and 8 hot swap drives and 2 5.25 spaces)
 * Spend the rest on large hard drives
