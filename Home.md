@@ -24,6 +24,7 @@ Archon is made up of the follow:
 * AMVD (Automated Music Video Download)
 * ARM (Automatic Ripping Machine)
 * Bazarr
+* Bitwarden
 * Beets
 * Calibre
 * ddclient
