@@ -5,7 +5,7 @@ Archon is made up of the follow software packages:
 ### Main Software
 * [[Jellyfin]]
 * [[Firefly III]]
-* Grocy
+* [[Grocy]]
 * Home Assistant
 * NextCloud
 * Steam Headless
