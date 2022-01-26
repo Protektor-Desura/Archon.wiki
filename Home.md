@@ -43,5 +43,5 @@ Archon is made up of the follow software packages:
 * Unmanic
 * VPN
 * Watchtower
-* ZeroTier
+* [[ZeroTier]]
 
