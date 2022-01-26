@@ -39,7 +39,6 @@ Archon is made up of the follow:
 * nzbget
 * nzbhydra2
 * Ombi
-* Picard
 * Podgrab
 * Portainer
 * Prowlarr
