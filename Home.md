@@ -3,7 +3,7 @@ Archon is a server to manage everything in your home, while at the same time hel
 Archon is made up of the follow:
 
 ### Hardware
-* Server
+* [[Server]]
 * Router
 * Smart Home
 * Smart Speakers
