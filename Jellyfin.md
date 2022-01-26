@@ -15,10 +15,13 @@
 * unRaid
 * Windows
 
+## Setup and Configuration
+* Quick-Start Guide
+* Step by Step Guide to Setup
+* Common Configurations
 
 ## Administrator Documentation
 
-* Quick-Start Guide: What to do after you've installed Jellyfin to get it up and running.
 * Migrating: How to migrate Jellyfin.
 * Plugins: How to install and manage plugins.
 * Networking: Networking settings and troubleshooting.
