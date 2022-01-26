@@ -1,1 +1,1 @@
-ERP beyond your fridge. Grocy is a web-based self-hosted groceries & household management solution for your home.
+[Grocy](https://grocy.info/) is a web-based self-hosted groceries & household management solution for your home.
