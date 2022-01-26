@@ -26,3 +26,10 @@ It is recommended to use [Ubuntu](https://ubuntu.com/). The reason being is that
 The best version of Ubuntu to use is the server version and more specifically the LTS (Long Term Support) version. The reason is that we want to build on top of a stable system and don't necessarily need the bleeding edge versions of software.
 
 * [Ubuntu Server OS LTS](https://ubuntu.com/download/server)
+
+## Server Software
+* RAID
+* MergerFS
+* SnapRAID
+* AppleTalk (Apple File Sharing)
+* SAMBA/CIFS (Apple & Windows File Sharing)
