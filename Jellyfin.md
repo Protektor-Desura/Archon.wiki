@@ -1,3 +1,3 @@
 [Jellyfin](https://jellyfin.org/) is a client/server suite of multimedia applications designed to organize, manage, and share digital media files to networked devices. Jellyfin consists of a server application and another application running on a client device such as a smartphone, tablet, smart TV, streaming media player, game console or in a web browser. Jellyfin also can serve media to DLNA and Chromecast-enabled devices. It is a free and [open-source](https://github.com/jellyfin/jellyfin) software fork of [Emby](https://emby.media/).
 
-[[Jellfin Clients]]
+[[Jellyfin Clients]]
