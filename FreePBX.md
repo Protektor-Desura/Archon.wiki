@@ -1,0 +1,1 @@
+[FreePBX](http://www.freepbx.org/) is a web-based open-source graphical user interface (GUI) that manages [Asterisk](https://www.asterisk.org/), a voice over IP and telephony server.
