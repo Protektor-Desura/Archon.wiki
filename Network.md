@@ -3,12 +3,13 @@ Temp placeholder for Network Hardware.
 ## Cable Modem
 * [ARRIS SURFboard SB8200](https://www.surfboard.com/products/cable-modems/sb8200/)
 
-## Switch
+## Ethernet Switch
 * [Open Switch](https://www.openswitch.net/)
-
-## TV Tuner
-* [Silicon Dust HDHomeRun](https://www.silicondust.com/product/hdhomerun-flex-4k/)
+* [Power Over Ethernet](https://en.wikipedia.org/wiki/Power_over_Ethernet)
 
 ## Router
 * [Open Mesh](https://www.open-mesh.org/projects/open-mesh/wiki)
 * [OpenWRT](https://www.surfboard.com/products/cable-modems/sb8200/)
+
+## TV Tuner
+* [Silicon Dust HDHomeRun](https://www.silicondust.com/product/hdhomerun-flex-4k/)
