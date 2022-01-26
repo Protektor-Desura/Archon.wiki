@@ -4,7 +4,7 @@ Temp placeholder for Network Hardware.
 * [ARRIS SURFboard SB8200](https://www.surfboard.com/products/cable-modems/sb8200/)
 
 ## Switch
-*[Open Switch](https://www.openswitch.net/)
+* [Open Switch](https://www.openswitch.net/)
 
 ## TV Tuner
 * [Silicon Dust HDHomeRun](https://www.silicondust.com/product/hdhomerun-flex-4k/)
