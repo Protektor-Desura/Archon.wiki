@@ -18,10 +18,10 @@ Stream games running on Docker with hardware acceleration and low latency using 
 * [GPD Win 3](https://gpd.hk/gpdwin3)  $1,137
 * [GPD Win Max 2021](https://gpd.hk/gpdwinmax2021) $1,155
 * [One Gx1 Pro](https://www.1netbook.com/onegx1-pro/) $1,399
-* [ONEXPLAYER Mini](https://onexplayerstore.com/products/new-onexplayer-mini-intel-i7-1195g7) $1,259-$1,687
-* [ONEXPLAYER 1S](https://onexplayerstore.com/products/onexplayer-1s-handheld-gaming-console-1195g7-and-1tb) $1,419
-* [ONEXPLAYER AMD Ryzen 4800U](https://onexplayerstore.com/products/onexplayer-amd-4800u-1tb-handheld-gaming-console) $999
-* [ONEXPLAYER AMD Ryzen 5700U](https://onexplayerstore.com/products/ryzen-7-5700u) $1,419
+* [One X Player Mini](https://onexplayerstore.com/products/new-onexplayer-mini-intel-i7-1195g7) $1,259-$1,687
+* [One X Player 1S](https://onexplayerstore.com/products/onexplayer-1s-handheld-gaming-console-1195g7-and-1tb) $1,419
+* [One X Player AMD Ryzen 4800U](https://onexplayerstore.com/products/onexplayer-amd-4800u-1tb-handheld-gaming-console) $999
+* [One X Player AMD Ryzen 5700U](https://onexplayerstore.com/products/ryzen-7-5700u) $1,419
 * [Steam Deck](https://www.steamdeck.com/en/) $399 (16 GB/64GB eMMC) $529 (16 GB/256GB NVMe) $649 (16 GB/512GB NVMe)
 
 
