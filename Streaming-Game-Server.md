@@ -44,5 +44,5 @@ Stream games running on Docker with hardware acceleration and low latency using 
 | OS | Windows 10 | Windows 10 | Windows 10 |
 | Dimensions | 255mm x 106mm x 20mm 10″ x 4.2″ x 0.8″ | 255mm x 106mm x 20mm 10″ x 4.2″ x 0.8″ | 267 x 112 x 30 mm | 267 x 112 x 30 mm |
 | Weight | 650 grams 1.4 pounds | 650 grams 1.4 pounds | 720g 1.5 pounds | 720g 1.5 pounds |
-| Docking Station | USB-C, 2 x USB-A, HDMI 2,0b, Gigabit Ethernet, PD Power, TF Slot, SD Slot | USB-C, 2 x USB-A, HDMI 2,0b, Gigabit Ethernet, PD Power, TF Slot, SD Slot | None | None |
+| Docking Station | USB-C, 2 x USB-A, HDMI 2.0b, Gigabit Ethernet, PD Power, TF Slot, SD Slot | USB-C, 2 x USB-A, HDMI 2.0b, Gigabit Ethernet, PD Power, TF Slot, SD Slot | None | None |
 | Price | $925 (512GB) $1,015 (1TB) | $1,315 | $1,315 (16GB/1TB) $1,465 (16GB/2TB)| $1,565 | $1,040 (Core i5-1135G7) $1,215 (Core i7-1165G7) | $1,155 (Core i7-1195G7) $1,155 (Core AMD Ryzen 7 4800U) | $1399 and up | 16GB/512GB for $1239 16GB/1TB for $1399 16GB/2TB for $1599 | $1,419 | $999 | $1,419 | $399 (64GB eMMC) $529 (256GB NVMe) $649 (512GB NVMe) |
