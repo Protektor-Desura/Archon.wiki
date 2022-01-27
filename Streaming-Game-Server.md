@@ -11,8 +11,8 @@ Stream games running on Docker with hardware acceleration and low latency using 
 Stream games running on Docker with hardware acceleration and low latency using [Steam Link](https://store.steampowered.com/app/353380/Steam_Link/) protocol.
 
 # Gaming Devices
-* [AyaNeo 2021](https://store.ayaneo.com/products/ayaneo-2021) $925-$1,015
-* [AyaNeo 2021 Pro](https://store.ayaneo.com/products/ayaneo-2021-pro) $1,215-$1,315
+* [AyaNeo 2021](https://store.ayaneo.com/products/ayaneo-2021) $925 (512GB) $1,015 (1TB)
+* [AyaNeo 2021 Pro](https://store.ayaneo.com/products/ayaneo-2021-pro) $1,315
 * [AyaNeo Next](https://next.ayaneo.com/)  $1,315 (16GB/1TB) $1,465 (16GB/2TB)
 * [AyaNeo Next Pro](https://next.ayaneo.com/) $1,565 (32GB/2TB)
 * [GPD Win 3](https://gpd.hk/gpdwin3)  $1,137
