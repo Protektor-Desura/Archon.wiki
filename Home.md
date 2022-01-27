@@ -2,27 +2,26 @@ Archon is a server to manage everything in a home, while at the same time helpin
 
 Archon is made up of the follow:
 
-### Hardware
+# Hardware
 * [[Server]]
 * [[Network]]
 * [[Home Automation]]
 
-### Main Software
+# Main Software
 * [[Jellyfin]]
+* [[NextCloud]]
+* [[Home Assistant]]
+* [[Streaming Game Server]]
+* [[Grocy]]
 * [[Firefly III]]
 * [[FreePBX]]
-* [[Grocy]]
-* [[Home Assistant]]
-* [[NextCloud]]
-* [[Streaming Game Server]]
 
-### Support Software
+# Support Software
 * [[AMD]] (Automated Music Download)
 * AMTD (Automated Movie Trailer Download)
 * AMVD (Automated Music Video Download)
 * ARM (Automatic Ripping Machine)
 * Bazarr
-* Bitwarden
 * Beets
 * Calibre
 * ddclient
@@ -52,3 +51,10 @@ Archon is made up of the follow:
 * WireGuard
 * [[ZeroTier]]
 
+# Client Software
+* JDownloader2 Browser Plugins
+* Jellyfin Clients
+* NextCloud Clients & Browser Plugins
+* Steam & Steam Link Clients
+* Torrent Browser Plugins
+* ZeroTier Clients
