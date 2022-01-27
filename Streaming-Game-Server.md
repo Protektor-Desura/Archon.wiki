@@ -28,7 +28,7 @@ Stream games running on Docker with hardware acceleration and low latency using 
 | | AyaNeo 2021 | AyaNeo 2021 Pro | AyaNeo Next | AyaNeo Next Pro | GPD Win 3 | GPD Win Max 2021 | One Gx1 Pro | ONEXPLAYER Mini | ONEXPLAYER 1S | ONEXPLAYER AMD Ryzen 4800U | ONEXPLAYER AMD Ryzen 5700U | Steam Deck |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | Display | 7-inch IPS touchscreen 1280 x 800 | 7-inch IPS touchscreen 1280 x 800 | 7-inch IPS 1280 X 800, 5-Point Capacitive Touch | 7-inch IPS 1280 X 800, 5-Point Capacitive Touch |
-| CPU | AMD Ryzen 5 4500U | AMD Ryzen 7 4800U | AMD Ryzen 7 5825U ZEN 3, 7nm, 8-core, 16-thread | AMD Ryzen 7 5825U ZEN 3, 7nm, 8-core, 16-thread |
+| CPU | AMD Ryzen 5 4500U ZEN2, 7nm, 6-core, 6-thread | AMD Ryzen 7 4800U ZEN2, 7nm, 8-core, 16-thread | AMD Ryzen 7 5825U ZEN 3, 7nm, 8-core, 16-thread | AMD Ryzen 7 5825U ZEN 3, 7nm, 8-core, 16-thread |
 | GPU | Radeon Vega 6 | Radeon Vega 6 | AMD Radeon Vega 8 2000MHz | AMD Radeon Vega 8 2000MHz |
 | RAM | 16GB | 16GB | 16GB LPDDR4x 4266MHz | 32GB LPDDR4x 4266MHz| 
 | Storage | 512GB or 1TB | 1TB | 1TB / 2TB M.2 (NVMe) 2280 | 2TB M.2 (NVMe) 2280 |
