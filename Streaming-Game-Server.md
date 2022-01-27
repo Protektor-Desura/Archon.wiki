@@ -11,9 +11,9 @@ Stream games running on Docker with hardware acceleration and low latency using 
 Stream games running on Docker with hardware acceleration and low latency using [Steam Link](https://store.steampowered.com/app/353380/Steam_Link/) protocol.
 
 # Gaming Devices
-* [Aya Neo 2021](https://store.ayaneo.com/products/ayaneo-2021) $925-$1,015
-* [Aya Neo 2021 Pro](https://store.ayaneo.com/products/ayaneo-2021-pro) $1,215-$1,315
-* [Aya Neo Next](https://next.ayaneo.com/)  $1,345
+* [AyaNeo 2021](https://store.ayaneo.com/products/ayaneo-2021) $925-$1,015
+* [AyaNeo 2021 Pro](https://store.ayaneo.com/products/ayaneo-2021-pro) $1,215-$1,315
+* [AyaNeo Next](https://next.ayaneo.com/)  $1,345
 * [GPD Win 3](https://gpd.hk/gpdwin3)  $1,137
 * [GPD Win Max 2021](https://gpd.hk/gpdwinmax2021) $1,155
 * [One Gx1 Pro](https://www.1netbook.com/onegx1-pro/) $1,399
@@ -24,7 +24,7 @@ Stream games running on Docker with hardware acceleration and low latency using 
 * [Steam Deck](https://www.steamdeck.com/en/)
 
 
-| | Aya Neo 2021 | Aya Neo 2021 Pro | Aya Neo Next | Aya Neo Next Pro | GPD Win 3 | GPD Win Max 2021 | One Gx1 Pro | ONEXPLAYER Mini | ONEXPLAYER 1S | ONEXPLAYER AMD Ryzen 4800U | ONEXPLAYER AMD Ryzen 5700U | Steam Deck |
+| | AyaNeo 2021 | AyaNeo 2021 Pro | AyaNeo Next | AyaNeo Next Pro | GPD Win 3 | GPD Win Max 2021 | One Gx1 Pro | ONEXPLAYER Mini | ONEXPLAYER 1S | ONEXPLAYER AMD Ryzen 4800U | ONEXPLAYER AMD Ryzen 5700U | Steam Deck |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | Display | 7-inch IPS touchscreen 1280 x 800 | 7-inch IPS touchscreen 1280 x 800 |
 | CPU | AMD Ryzen 5 4500U | AMD Ryzen 7 4800U |
