@@ -36,12 +36,12 @@ Stream games running on Docker with hardware acceleration and low latency using 
 | Game Controllers | 2 x Analog sticks (press down for L3/R3) Analog L2/R2 triggers D-Pad X, Y, A, B keys Dual vibration motors 6-axis Gyroscope & accelerometer | 2 x Analog sticks (press down for L3/R3) Analog L2/R2 triggers D-Pad X, Y, A, B keys Dual vibration motors 6-axis Gyroscope & accelerometer | Hall Effect Sensors 2 x Analog sticks (press down for L3/R3) Linear L2/R2 triggers D-Pad X, Y, A, B keys Dual vibration motors 6-axis Gyroscope & accelerometer | Hall Effect Sensors 2 x Analog sticks (press down for L3/R3) Linear L2/R2 triggers D-Pad X, Y, A, B keys Dual vibration motors 6-axis Gyroscope & accelerometer |
 | Other buttons & switches | Volume Up Volume Down Windows navigation buttons | Volume Up Volume Down Windows navigation buttons | Volume Up Volume Down Windows navigation buttons | Volume Up Volume Down Windows navigation buttons |
 | Keyboard | Virtual | Virtual | Virtual | Virtual |
-| Battery & Charging | 47 Whr battery 65 W fast charging | 47 Whr battery 65 W fast charging | 47 Whr battery | 47 Whr battery |
+| Battery & Charging | 47 Whr battery 65 W fast charging | 47 Whr battery 65 W fast charging | 47 Whr battery 60 W fast charging | 47 Whr battery 60 W fast charging |
 | Wireless | WiFi 6 Bluetooth 5.0 | WiFi 6 Bluetooth 5.0 | WiFi 6E Bluetooth 5.2 | WiFi 6E Bluetooth 5.2 |
 | Audio| Stereo speakers 3.5mm audio | Stereo speakers 3.5mm audio | Stereo speakers 3.5mm audio | Stereo speakers 3.5mm audio |
 | Security | No biometric security | No biometric security | Fingerprint Unlock One-touch Wake Up | Fingerprint Unlock One-touch Wake Up |
 | Webcam & Mic | None | None | None | None |
-| OS | Windows 10 | Windows 10 | Windows 10 |
+| OS | Windows 10 | Windows 10 | Windows 11 | Windows 11 |
 | Dimensions | 255mm x 106mm x 20mm 10″ x 4.2″ x 0.8″ | 255mm x 106mm x 20mm 10″ x 4.2″ x 0.8″ | 267 x 112 x 30 mm | 267 x 112 x 30 mm |
 | Weight | 650 grams 1.4 pounds | 650 grams 1.4 pounds | 720g 1.5 pounds | 720g 1.5 pounds |
 | Docking Station | USB-C, 2 x USB-A, HDMI 2.0b, Gigabit Ethernet, PD Power, TF Slot, SD Slot | USB-C, 2 x USB-A, HDMI 2.0b, Gigabit Ethernet, PD Power, TF Slot, SD Slot | None | None |
