@@ -13,7 +13,8 @@ Stream games running on Docker with hardware acceleration and low latency using 
 # Gaming Devices
 * [AyaNeo 2021](https://store.ayaneo.com/products/ayaneo-2021) $925-$1,015
 * [AyaNeo 2021 Pro](https://store.ayaneo.com/products/ayaneo-2021-pro) $1,215-$1,315
-* [AyaNeo Next](https://next.ayaneo.com/)  $1,345
+* [AyaNeo Next](https://next.ayaneo.com/)  $1,315 (16GB/1TB) $1,465 (16GB/2TB)
+* [AyaNeo Next Pro](https://next.ayaneo.com/) $1,565 (32GB/2TB)
 * [GPD Win 3](https://gpd.hk/gpdwin3)  $1,137
 * [GPD Win Max 2021](https://gpd.hk/gpdwinmax2021) $1,155
 * [One Gx1 Pro](https://www.1netbook.com/onegx1-pro/) $1,399
@@ -21,27 +22,27 @@ Stream games running on Docker with hardware acceleration and low latency using 
 * [ONEXPLAYER 1S](https://onexplayerstore.com/products/onexplayer-1s-handheld-gaming-console-1195g7-and-1tb) $1,419
 * [ONEXPLAYER AMD Ryzen 4800U](https://onexplayerstore.com/products/onexplayer-amd-4800u-1tb-handheld-gaming-console) $999
 * [ONEXPLAYER AMD Ryzen 5700U](https://onexplayerstore.com/products/ryzen-7-5700u) $1,419
-* [Steam Deck](https://www.steamdeck.com/en/)
+* [Steam Deck](https://www.steamdeck.com/en/) $399 (16 GB/64GB eMMC) $529 (16 GB/256GB NVMe) $649 (16 GB/512GB NVMe)
 
 
 | | AyaNeo 2021 | AyaNeo 2021 Pro | AyaNeo Next | AyaNeo Next Pro | GPD Win 3 | GPD Win Max 2021 | One Gx1 Pro | ONEXPLAYER Mini | ONEXPLAYER 1S | ONEXPLAYER AMD Ryzen 4800U | ONEXPLAYER AMD Ryzen 5700U | Steam Deck |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Display | 7-inch IPS touchscreen 1280 x 800 | 7-inch IPS touchscreen 1280 x 800 |
-| CPU | AMD Ryzen 5 4500U | AMD Ryzen 7 4800U |
-| GPU | Radeon Vega 6 | Radeon Vega 6 |
-| RAM | 16GB | 16GB |
-| Storage | 512GB or 1TB | 1TB |
-| Ports | 3 x USB 3.2 Gen 2 Type-C | 3 x USB 3.2 Gen 2 Type-C |
-| Game Controllers | 2 x Analog sticks (press down for L3/R3) Analog L2/R2 triggers D-Pad X, Y, A, B keys Dual vibration motors 6-axis Gyroscope & accelerometer | 2 x Analog sticks (press down for L3/R3) Analog L2/R2 triggers D-Pad X, Y, A, B keys Dual vibration motors 6-axis Gyroscope & accelerometer |
-| Other buttons & switches | Volume Up Volume Down Windows navigation buttons | Volume Up Volume Down Windows navigation buttons | Volume Up Volume Down Windows navigation buttons |
-| Keyboard | Virtual | Virtual | Virtual |
-| Battery & Charging | 47 Whr battery 65 W fast charging | 47 Whr battery 65 W fast charging | 47 Whr battery 65 W fast charging |
-| Wireless | WiFi 6 Bluetooth 5.0 | WiFi 6 Bluetooth 5.0 | WiFi 6E Bluetooth 5.2 |
-| Audio| Stereo speakers 3.5mm audio | Stereo speakers 3.5mm audio | Stereo speakers 3.5mm audio |
-| Security | No biometric security | No biometric security | Fingerprint reader in power button |
-| Webcam & Mic | None | None | None |
+| Display | 7-inch IPS touchscreen 1280 x 800 | 7-inch IPS touchscreen 1280 x 800 | 7-inch IPS 1280 X 800, 5-Point Capacitive Touch | 7-inch IPS 1280 X 800, 5-Point Capacitive Touch |
+| CPU | AMD Ryzen 5 4500U | AMD Ryzen 7 4800U | AMD Ryzen 7 5825U | AMD Ryzen 7 5825U |
+| GPU | Radeon Vega 6 | Radeon Vega 6 | AMD Radeon Vega 8 2000MHz | AMD Radeon Vega 8 2000MHz |
+| RAM | 16GB | 16GB | 16GB LPDDR4x 4266MHz | 32GB LPDDR4x 4266MHz| 
+| Storage | 512GB or 1TB | 1TB | 1TB / 2TB M.2 (NVMe) 2280 | 2TB M.2 (NVMe) 2280 |
+| Ports | USB-C x3 | USB-C x3 | USB-C x2 | USB-C x2 |
+| Game Controllers | 2 x Analog sticks (press down for L3/R3) Analog L2/R2 triggers D-Pad X, Y, A, B keys Dual vibration motors 6-axis Gyroscope & accelerometer | 2 x Analog sticks (press down for L3/R3) Analog L2/R2 triggers D-Pad X, Y, A, B keys Dual vibration motors 6-axis Gyroscope & accelerometer | Hall Effect Sensors 2 x Analog sticks (press down for L3/R3) Linear L2/R2 triggers D-Pad X, Y, A, B keys Dual vibration motors 6-axis Gyroscope & accelerometer | Hall Effect Sensors 2 x Analog sticks (press down for L3/R3) Linear L2/R2 triggers D-Pad X, Y, A, B keys Dual vibration motors 6-axis Gyroscope & accelerometer |
+| Other buttons & switches | Volume Up Volume Down Windows navigation buttons | Volume Up Volume Down Windows navigation buttons | Volume Up Volume Down Windows navigation buttons | Volume Up Volume Down Windows navigation buttons |
+| Keyboard | Virtual | Virtual | Virtual | Virtual |
+| Battery & Charging | 47 Whr battery 65 W fast charging | 47 Whr battery 65 W fast charging | 47 Whr battery | 47 Whr battery |
+| Wireless | WiFi 6 Bluetooth 5.0 | WiFi 6 Bluetooth 5.0 | WiFi 6E Bluetooth 5.2 | WiFi 6E Bluetooth 5.2 |
+| Audio| Stereo speakers 3.5mm audio | Stereo speakers 3.5mm audio | Stereo speakers 3.5mm audio | Stereo speakers 3.5mm audio |
+| Security | No biometric security | No biometric security | Fingerprint Unlock One-touch Wake Up | Fingerprint Unlock One-touch Wake Up |
+| Webcam & Mic | None | None | None | None |
 | OS | Windows 10 | Windows 10 | Windows 10 |
-| Dimensions | 255mm x 106mm x 20mm 10″ x 4.2″ x 0.8″ | 255mm x 106mm x 20mm 10″ x 4.2″ x 0.8″ | ???? |
-| Weight | 650 grams 1.4 pounds | 650 grams 1.4 pounds | ???? |
-| Docking Station | None | None | None |
-| Price | $925 (512GB) $1,015 (1TB) | $1,315 | $1,315 (16GB/1TB) $1,465 (16GB/2TB) $1,565 (32GB/2TB)| ???? | $1,040 (Core i5-1135G7) $1,215 (Core i7-1165G7) | $1,155 (Core i7-1195G7) $1,155 (Core AMD Ryzen 7 4800U) | $1399 and up | 16GB/512GB for $1239 16GB/1TB for $1399 16GB/2TB for $1599 | $1,419 | $999 | $1,419 | $399 (64GB eMMC) $529 (256GB NVMe) $649 (512GB NVMe) |
+| Dimensions | 255mm x 106mm x 20mm 10″ x 4.2″ x 0.8″ | 255mm x 106mm x 20mm 10″ x 4.2″ x 0.8″ | 267 x 112 x 30 mm | 267 x 112 x 30 mm |
+| Weight | 650 grams 1.4 pounds | 650 grams 1.4 pounds | 720g 1.5 pounds | 720g 1.5 pounds |
+| Docking Station | None | None | None | None |
+| Price | $925 (512GB) $1,015 (1TB) | $1,315 | $1,315 (16GB/1TB) $1,465 (16GB/2TB)| $1,565 | $1,040 (Core i5-1135G7) $1,215 (Core i7-1165G7) | $1,155 (Core i7-1195G7) $1,155 (Core AMD Ryzen 7 4800U) | $1399 and up | 16GB/512GB for $1239 16GB/1TB for $1399 16GB/2TB for $1599 | $1,419 | $999 | $1,419 | $399 (64GB eMMC) $529 (256GB NVMe) $649 (512GB NVMe) |
