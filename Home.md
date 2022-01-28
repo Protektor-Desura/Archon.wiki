@@ -56,6 +56,6 @@ Archon is made up of the follow:
 * [[Jellyfin Clients]]
 * [[Moonlight Clients]]
 * [[NextCloud Clients]]
-* Steam Link Clients
+* [[Steam Link Clients]]
 * Torrent Browser Plugins
 * ZeroTier Clients
