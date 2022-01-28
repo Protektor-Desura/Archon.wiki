@@ -1,6 +1,6 @@
-[ZeroTier](https://www.zerotier.com/) combines the capabilities of VPN and SD-WAN, simplifying network management. Enjoy flexibility while avoiding costly hardware vendor lock in. 
+[ZeroTier](https://www.zerotier.com/) combines the capabilities of [VPN](https://en.wikipedia.org/wiki/Virtual_private_network) and [SD-WAN](https://en.wikipedia.org/wiki/SD-WAN), simplifying network management. Enjoy flexibility while avoiding costly hardware vendor lock in. 
 
-These are clients for connecting to ZeroTier network, effectively a [VPN](https://en.wikipedia.org/wiki/Virtual_private_network).
+These are clients for connecting a ZeroTier network.
 
 # Clients
 * [Apple iOS](https://itunes.apple.com/us/app/zerotier-one/id1084101492?mt=8)
