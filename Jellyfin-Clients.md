@@ -20,8 +20,10 @@ There are multiple clients that you can use to connect to Jellyfin on Desktops, 
 * [Sonixd](https://github.com/jeffvli/sonixd) - **Music Player**
 
 # Mobile
+### Amazon Fire OS
+* [Jellyfin Mobile](https://www.amazon.com/Jellyfin/dp/B081RFTTQ9/)
+
 ### Android
-* [Jellyfin Mobile](https://www.amazon.com/Jellyfin/dp/B081RFTTQ9/) (Amazon Store)
 * [Jellyfin Mobile](https://f-droid.org/en/packages/org.jellyfin.mobile/) (F-Droid Store)
 * [Jellyfin Mobile](https://play.google.com/store/apps/details?id=org.jellyfin.mobile) (Google Store)
 
@@ -42,11 +44,13 @@ There are multiple clients that you can use to connect to Jellyfin on Desktops, 
 * [Mopidy](https://github.com/jellyfin/mopidy-jellyfin) - **Jellyfin Extension for Mopidy Music**
 
 # TVs
+### Amazon Fire OS
+* [Jellyfin TV](https://www.amazon.com/gp/aw/d/B07TX7Z725)
+* [MrMC](https://www.amazon.com/gp/product/B01ENT3I1Q/ref=mas_pm_mrmc) **Commercial**
+
 ### Android TV
-* [Jellyfin TV](https://www.amazon.com/gp/aw/d/B07TX7Z725) (Amazon Store)
-* [Jellyfin TV](https://play.google.com/store/apps/details?id=org.jellyfin.androidtv) (Google Store)
-* [MrMC](https://www.amazon.com/gp/product/B01ENT3I1Q/ref=mas_pm_mrmc) **Commercial** (Amazon Store)
-* [MrMC](https://play.google.com/store/apps/details?id=tv.mrmc.mrmc) **Commercial** (Google Store)
+* [Jellyfin TV](https://play.google.com/store/apps/details?id=org.jellyfin.androidtv)
+* [MrMC](https://play.google.com/store/apps/details?id=tv.mrmc.mrmc) **Commercial**
 
 ### Apple TV
 * [Jellyfin TV](https://testflight.apple.com/join/WiN0G62Q)
