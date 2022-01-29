@@ -1,6 +1,6 @@
 Here is a list of devices that can be used if your TV is not a smart TV. It might be cheaper to go this route for a non-smart TV than the added expense of a smart TV that might not support the video and audio codecs that are the latest and best.
 
-The least expensive device currently is the Walmart Onn Android TV UHD Streaming Device 4K which does everything but AV1 video codec. The Amazon Firestick 4K Max is currently the cheapest device that supports AV1.
+The least expensive device, at the time of writing, is the Walmart Onn Android TV UHD 4K which does everything but AV1 video codec. The Amazon Firestick 4K Max is currently the cheapest device that supports AV1.
 
 Please check with stores for current pricing on devices.
 
@@ -22,5 +22,5 @@ Please check with stores for current pricing on devices.
 | [Roku Streaming Stick 4K+](https://www.roku.com/products/roku-streaming-stick-4k-plus) | Roku | 4k/2160p | | | | | | |
 | [Roku Ultra](https://www.roku.com/products/roku-ultra) | Roku | 4k/2160p | | | | | | |
 | [Tivo Stream 4k](https://www.tivo.com/products/stream-4k) | Android TV | | | | | | | |
-| [Walmart Onn FHD Streaming Device](https://www.walmart.com/ip/onn-FHD-Streaming-Device/148740640) | Android TV | 1080p | | | | | | |
-| [Walmart Onn Android TV UHD Streaming Device 4K](https://www.walmart.com/ip/onn-Android-TV-UHD-Streaming-Device/636597403) | Android TV | 4k/2160p | | | | | | |
+| [Walmart Onn FHD](https://www.walmart.com/ip/onn-FHD-Streaming-Device/148740640) | Android TV | 1080p | | | | | | |
+| [Walmart Onn Android TV UHD 4K](https://www.walmart.com/ip/onn-Android-TV-UHD-Streaming-Device/636597403) | Android TV | 4k/2160p | | | | | | |
