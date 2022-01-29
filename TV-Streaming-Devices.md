@@ -1,6 +1,6 @@
 Here is a list of devices that can be used if your TV is not a smart TV. It might be cheaper to go this route for a non-smart TV than the added expense of a smart TV that might not support the video and audio codecs that are the latest and best.
 
-The least expensive device, at the time of writing, is the Walmart Onn Android TV UHD 4K which does everything but AV1 video codec. The Amazon Firestick 4K Max is currently the cheapest device that supports AV1.
+The least expensive device, at the time of writing, is the Walmart Onn Android TV UHD 4K which does everything but the AV1 video codec. The Amazon Firestick 4K Max is currently, at the time of writing, the least expensive device that supports the AV1 video codec.
 
 Please check with stores for current pricing on devices.
 
