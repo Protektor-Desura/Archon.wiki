@@ -1,0 +1,20 @@
+Here is a list of devices that can be used if your TV is not a smart TV. It might be cheaper to go this route for a non-smart TV than the added expense of a smart TV that might not support the video and audio codecs that are the latest and best.
+
+The least expensive device currently is the Walmart Onn Android TV UHD Streaming Device 4K which does everything but AV1 video codec. The Amazon Firestick 4K Max is currently the cheapest device that supports AV1.
+
+* [Apple TV HD](https://www.apple.com/shop/buy-tv/apple-tv-hd/)
+* [Apple TV 4K](https://www.apple.com/apple-tv-4k/)
+* [Amazon Firestick Lite](https://www.amazon.com/fire-tv-stick-lite/dp/B07YNLBS7R/)
+* [Amazon Firestick](https://www.amazon.com/fire-tv-stick-with-3rd-gen-alexa-voice-remote/dp/B08C1W5N87/)
+* [Amazon Firestick 4K](https://www.amazon.com/all-new-fire-tv-stick-4k-with-alexa-voice-remote/dp/B08XVYZ1Y5/)
+* [Amazon Firestick 4K Max](https://www.amazon.com/fire-tv-stick-4k-max-with-alexa-voice-remote/dp/B08MQZXN1X/)
+* [Amazon Fire TV Cube](https://www.amazon.com/all-new-fire-tv-cube-with-alexa-voice-remote/dp/B07KGVB6D6/)
+* [Roku Express](https://www.roku.com/products/roku-express)
+* [Roku Express 4K+](https://www.roku.com/products/roku-express-4k-plus)
+* [Roku Streambar](https://www.roku.com/products/audio/roku-streambar)
+* [Roku Streaming Stick 4K](https://www.roku.com/products/roku-streaming-stick-4k)
+* [Roku Streaming Stick 4K+](https://www.roku.com/products/roku-streaming-stick-4k-plus)
+* [Roku Ultra](https://www.roku.com/products/roku-ultra)
+* [Tivo Stream 4k](https://www.tivo.com/products/stream-4k)
+* [Walmart Onn FHD Streaming Device](https://www.walmart.com/ip/onn-FHD-Streaming-Device/148740640)
+* [Walmart Onn Android TV UHD Streaming Device 4K](https://www.walmart.com/ip/onn-Android-TV-UHD-Streaming-Device/636597403)
