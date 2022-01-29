@@ -10,6 +10,7 @@ Archon is made up of the follow:
 * [[Server]]
 * [[Network]]
 * [[Home Automation]]
+* TV Streaming Devices
 
 # Main Software
 * [[Jellyfin]]
