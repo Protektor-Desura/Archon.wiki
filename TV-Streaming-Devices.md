@@ -9,6 +9,8 @@ The least expensive device currently is the Walmart Onn Android TV UHD Streaming
 * [Amazon Firestick 4K](https://www.amazon.com/all-new-fire-tv-stick-4k-with-alexa-voice-remote/dp/B08XVYZ1Y5/)
 * [Amazon Firestick 4K Max](https://www.amazon.com/fire-tv-stick-4k-max-with-alexa-voice-remote/dp/B08MQZXN1X/)
 * [Amazon Fire TV Cube](https://www.amazon.com/all-new-fire-tv-cube-with-alexa-voice-remote/dp/B07KGVB6D6/)
+* [NVidia Shield](https://www.nvidia.com/en-us/shield/shield-tv/)
+* [Nvidia Shield Pro](https://www.nvidia.com/en-us/shield/shield-tv-pro/)
 * [Roku Express](https://www.roku.com/products/roku-express)
 * [Roku Express 4K+](https://www.roku.com/products/roku-express-4k-plus)
 * [Roku Streambar](https://www.roku.com/products/audio/roku-streambar)
