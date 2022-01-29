@@ -2,6 +2,8 @@ Here is a list of devices that can be used if your TV is not a smart TV. It migh
 
 The least expensive device currently is the Walmart Onn Android TV UHD Streaming Device 4K which does everything but AV1 video codec. The Amazon Firestick 4K Max is currently the cheapest device that supports AV1.
 
+Please check with stores for current pricing on devices.
+
 * [Apple TV HD](https://www.apple.com/shop/buy-tv/apple-tv-hd/)
 * [Apple TV 4K](https://www.apple.com/apple-tv-4k/)
 * [Amazon Firestick Lite](https://www.amazon.com/fire-tv-stick-lite/dp/B07YNLBS7R/)
@@ -20,3 +22,8 @@ The least expensive device currently is the Walmart Onn Android TV UHD Streaming
 * [Tivo Stream 4k](https://www.tivo.com/products/stream-4k)
 * [Walmart Onn FHD Streaming Device](https://www.walmart.com/ip/onn-FHD-Streaming-Device/148740640)
 * [Walmart Onn Android TV UHD Streaming Device 4K](https://www.walmart.com/ip/onn-Android-TV-UHD-Streaming-Device/636597403)
+
+|   | OS | Audio Codecs | Video Codecs | Containers | HDR | Price
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| NVidia Shield | Android	| AAC, AAC+, eAAC+, MP3, WAVE, AMR, OGG Vorbis, FLAC, PCM, WMA, WMA-Pro, WMA-Lossless, Digital Plus, Dolby Atmos, Dolby TrueHD (pass-through), DTS-X (pass-through), and DTS-HD (pass-through) | H.263, MJPEG, MPEG4/H.264, WMV9/VC1, H.265/HEVC, VP8, VP9, H.264, MPEG1/2 | Xvid, DivX, ASF, AVI, MKV, MOV, M2TS, MPEG-TS, MP4, WEB-M | Yes | $149.99 |
+
