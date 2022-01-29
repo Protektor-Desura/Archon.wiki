@@ -26,6 +26,6 @@ Please check with stores for current pricing on devices.
 | [Roku Streaming Stick 4K](https://www.roku.com/products/roku-streaming-stick-4k) | Roku | 4k/2160p | | | | | | |
 | [Roku Streaming Stick 4K+](https://www.roku.com/products/roku-streaming-stick-4k-plus) | Roku | 4k/2160p | | | | | | |
 | [Roku Ultra](https://www.roku.com/products/roku-ultra) | Roku | 4k/2160p | | | | | | |
-| [Tivo Stream 4k](https://www.tivo.com/products/stream-4k) | Android TV | 4k/2160p | | | | | | |
+| [Tivo Stream 4k](https://www.tivo.com/products/stream-4k) | Android TV | 4k/2160p | Dolby Atmos | AVS, MPEG-1, MPEG-2, MPEG-4, H.264/AVC, H.265/HEVC, VP9, RealVideo 8/9/10, Dolby Vision **HDR/HDR10+/HLG** | AVI, DAT, ISO, MOV, MP4, MPEG, MPG, MKV, RM, WEBM, WMV | 8GB | 802.11ac | $39.99 |
 | [Walmart Onn FHD](https://www.walmart.com/ip/onn-FHD-Streaming-Device/148740640) | Android TV 9 | 1080p | Dolby Atmos, AC3, eAC3, AAC-LC, HE-AACv1, HE-AACv2, FLAC, MIDI, MP3, Vorbis, PCM/Wave, AMR-NB, **Opus** | H.264, H.265, **VP9**, Main/Main10 | 3GP, AAC, FLAC, M4A, M4P, MKV, MP4, OGG, MPEG-TS, **WEBM** | 8GB | 802.11ac | $14.88 |
 | [Walmart Onn Android TV UHD 4K](https://www.walmart.com/ip/onn-Android-TV-UHD-Streaming-Device/636597403) | Android TV 9 | 4k/2160p | Dolby Atmos, AC3, eAC3, AAC-LC, HE-AACv1, HE-AACv2, FLAC, MIDI, MP3, Vorbis, PCM/Wave, AMR-NB, **Opus** | H.264, H.265/HEVC, **VP9**, Main/Main10 | 3GP, AAC, FLAC, M4A, M4P, MKV, MP4, OGG, MPEG-TS, **WEBM** | 8GB | 802.11ac | $19.88 |
