@@ -25,5 +25,5 @@ Please check with stores for current pricing on devices.
 
 |   | OS | Audio Codecs | Video Codecs | Containers | HDR | Price
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| NVidia Shield | Android	| AAC, AAC+, eAAC+, MP3, WAVE, AMR, OGG Vorbis, FLAC, PCM, WMA, WMA-Pro, WMA-Lossless, Digital Plus, Dolby Atmos, Dolby TrueHD (pass-through), DTS-X (pass-through), and DTS-HD (pass-through) | H.263, MJPEG, MPEG4/H.264, WMV9/VC1, H.265/HEVC, VP8, VP9, H.264, MPEG1/2 | Xvid, DivX, ASF, AVI, MKV, MOV, M2TS, MPEG-TS, MP4, WEB-M | Yes | $149.99 |
+| [NVidia Shield](https://www.nvidia.com/en-us/shield/shield-tv/) | Android	| AAC, AAC+, eAAC+, MP3, WAVE, AMR, OGG Vorbis, FLAC, PCM, WMA, WMA-Pro, WMA-Lossless, Digital Plus, Dolby Atmos, Dolby TrueHD (pass-through), DTS-X (pass-through), and DTS-HD (pass-through) | H.263, MJPEG, H.264/MPEG4, WMV9/VC1, H.265/HEVC, VP8, VP9, H.264, MPEG1/2 | Xvid, DivX, ASF, AVI, MKV, MOV, M2TS, MPEG-TS, MP4, WEB-M | Yes | $149.99 |
 
