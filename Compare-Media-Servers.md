@@ -4,6 +4,7 @@
 <p>There are pieces of information that could not be found, so they are set to no, until proof/links can be provided. If there is any wrong or missing information send the correct information please.</p>
 <p>One other thing to know for Live TV streaming is that <a href="https://www.ffmpeg.org/">FFmpeg</a> does not have full <a href="https://datatracker.ietf.org/doc/html/rfc7933">RFC-7933</a> and <a href="https://datatracker.ietf.org/doc/html/rfc8216">RFC-8216</a> support, so some live streams do not play properly.</p>
 <p>Dolby AC-4 and MPEG-H 3D Audio support is missing from FFmpeg in order to be able to record and play back ATSC 3.0 over the air 4K broadcasts as well.</p>
+<p>It is recommended if you are interested in 4K TV that you check to see what areas are broadcasting in <a href="https://en.wikipedia.org/wiki/ATSC_3.0">ASTC 3.0</a> in the <a href="https://www.atsc.org/nextgen-tv/deployments/">USA</a>.</p>
 <br>
 <br>
 <br>
