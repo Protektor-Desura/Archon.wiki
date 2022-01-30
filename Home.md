@@ -4,7 +4,7 @@ Archon is a server to manage everything in a home, while at the same time helpin
 
 Archon is a Greek word that means "ruler". This will help you take control of your home and your internet connection.
 
-Anyone wondering why Jellyfin was chosen can look at this [[Compare Media Servers]] page.
+Anyone wondering why Jellyfin was chosen can look at this [[Compare Media Servers]] page. The main reason is open-source support and full client/server architecture.
 
 Archon is made up of the follow:
 
