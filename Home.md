@@ -12,6 +12,10 @@ Archon is made up of the follow:
 * [[Home Automation]]
 * [[TV Streaming Devices]]
 
+# Security
+* Routing
+* LAN Layout
+
 # Main Software
 * [[Jellyfin]]
 * [[NextCloud]]
