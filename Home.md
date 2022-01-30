@@ -4,6 +4,8 @@ Archon is a Greek word that means "ruler". This will help you take control of yo
 
 Anyone wondering why Jellyfin was chosen can look at this [[Compare Media Servers]] page.
 
+Archon is in it's very early stages, and should be considered pre-Alpha at this point.
+
 Archon is made up of the follow:
 
 # Hardware
