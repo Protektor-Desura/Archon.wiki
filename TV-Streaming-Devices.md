@@ -4,7 +4,9 @@ The least expensive device, at the time of writing, is the Walmart Onn Android T
 
 Note that most devices are able to support [VP9](https://en.wikipedia.org/wiki/VP9) Video Codec, [Opus](https://en.wikipedia.org/wiki/Opus_(audio_format)) Audio Codec and [WEBM](https://en.wikipedia.org/wiki/WebM) container. If subtitles are converted to VTT subtitles then it becomes possible to create an entire container for videos that is open-source and patent license free.
 
-Note that for streaming live TV from the Internet there are still issues that need to worked out to support every stream. Specifically full complete support of [RFC-7933](https://datatracker.ietf.org/doc/html/rfc7933) and [RFC-8216](https://datatracker.ietf.org/doc/html/rfc8216)
+Note that for streaming live TV from the Internet there are still issues that need to worked out to support every stream. Specifically full complete support of [RFC-7933](https://datatracker.ietf.org/doc/html/rfc7933) and [RFC-8216](https://datatracker.ietf.org/doc/html/rfc8216).
+
+Dolby AC-4 and MPEG-H 3D Audio support is missing from FFmpeg in order to be able to record and play back ATSC 3.0 over the air 4K broadcasts as well.
 
 Please check with stores for current pricing on devices.
 
