@@ -2,7 +2,7 @@
 <br>
 <p>Some links have been included to show where some of the information came from, especially on the pricing. The links should show current pricing.</p>
 <p>There are pieces of information that could not be found, so they are set to no, until proof/links can be provided. If there is any wrong or missing information send the correct information please.</p>
-<p>One other thing to know for Live TV streaming is that <a href="https://www.ffmpeg.org/">FFmpeg</a> does not have full <a href="https://datatracker.ietf.org/doc/html/rfc8216">RFC-8216</a> support, so some live streams do not play properly.
+<p>One other thing to know for Live TV streaming is that <a href="https://www.ffmpeg.org/">FFmpeg</a> does not have full <a href="https://datatracker.ietf.org/doc/html/rfc7933">RFC-7933</a> and <a href="https://datatracker.ietf.org/doc/html/rfc8216">RFC-8216</a> support, so some live streams do not play properly.
 <br>
 <br>
 <br>
