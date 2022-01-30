@@ -15,6 +15,7 @@ Archon is made up of the follow:
 # Security
 * Routing
 * LAN Layout
+* Reverse Proxy (ZeroTier/Tailscale/Nxgin)
 
 # Main Software
 * [[Jellyfin]]
