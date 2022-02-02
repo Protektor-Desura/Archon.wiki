@@ -1,4 +1,4 @@
-When discussing a server one of the things to keep in mind is to try and support as much [Open Source](https://en.wikipedia.org/wiki/Open_source) software and hardware as possible with full support in [Linux](https://www.linuxfoundation.org/). It is recommended to avoid using [Microsoft Windows](https://www.microsoft.com/en-us/windows/) and [Apple MacOS](https://www.apple.com/macos/) because both are proprietary and will try and lock customers in their ecosystem and then use data from customers to make customers' data a product they sell to other companies.
+When discussing a server one of the things to keep in mind is to try and support as much [Open-Source](https://en.wikipedia.org/wiki/Open_source) software and hardware as possible with full support in [Linux](https://www.linuxfoundation.org/). It is recommended to avoid using [Microsoft Windows](https://www.microsoft.com/en-us/windows/) and [Apple MacOS](https://www.apple.com/macos/) because both are proprietary and will try and lock customers in their ecosystem and then use data from customers to make customers' data a product they sell to other companies.
 
 ## Server Hardware
 
