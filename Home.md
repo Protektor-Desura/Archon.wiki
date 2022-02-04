@@ -48,7 +48,6 @@ Archon is made up of the follow:
 * Nginx
 * Nginx Proxy Manager
 * nzbget
-* nzbhydra2
 * Ombi
 * Podgrab
 * Portainer
