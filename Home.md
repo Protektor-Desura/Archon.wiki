@@ -61,7 +61,7 @@ Archon is made up of the follow:
 * VPN
 * Watchtower
 * WireGuard
-* YouMe
+* [[YouMe]]
 * [[ZeroTier]]
 
 # Client Software
