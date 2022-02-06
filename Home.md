@@ -44,6 +44,7 @@ Archon is made up of the follow:
 * jDownloader2
 * jellysub (Jellyfin Subsonic)
 * Lidarr
+* Media Cleaner
 * Mylar3
 * Nginx
 * Nginx Proxy Manager
