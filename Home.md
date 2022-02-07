@@ -8,6 +8,7 @@ Anyone wondering why Jellyfin was chosen can look at this [[Compare Media Server
 
 ## Features
 * Local cloud services
+* Local controlled home automation
 * Manage grocery list and food stores
 * Manage home finances and checkbook
 * Manage home internet and physical security
