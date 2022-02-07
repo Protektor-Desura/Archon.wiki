@@ -15,10 +15,10 @@ Anyone wondering why Jellyfin was chosen can look at this [[Compare Media Server
 * Stream board games to clients
 * Stream live radio to client
 * Stream live TV to clients
+* Stream movies to client
 * Stream music to clients
 * Stream reading material to clients (eBooks, Magazines, Comic Books)
-* Stream recorded TV shows to clients
-* Stream recorded Movies to client
+* Stream TV shows to clients
 * Stream video games to clients
 
 ## Hardware
