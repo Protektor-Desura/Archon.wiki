@@ -6,21 +6,33 @@ Archon is a Greek word that means "ruler". This will help you take control of yo
 
 Anyone wondering why Jellyfin was chosen can look at this [[Compare Media Servers]] page. The main reason is open-source support and full client/server architecture.
 
-Archon is made up of the follow:
+## Features
+* Local cloud services
+* Manage grocery list and food stores
+* Manage home finances and checkbook
+* Manage home internet and physical security
+* Stream board games to clients
+* Stream live radio to client
+* Stream live TV to clients
+* Stream music to clients
+* Stream reading material to clients (eBooks, Magazines, Comic Books)
+* Stream recorded TV shows to clients
+* Stream recorded Movies to client
+* Stream video games to clients
 
-# Hardware
+## Hardware
 * [[Server]]
 * [[Network]]
 * [[Home Automation]]
 * [[TV Streaming Devices]]
 
-# Security
+## Security
 * Routing
 * LAN Layout
 * Reverse Proxy (Nxgin)
 * VPN (Tailscale/Wireguard/ZeroTier)
 
-# Main Software
+## Main Software
 * [[Jellyfin]]
 * [[NextCloud]]
 * [[Home Assistant]]
@@ -30,7 +42,7 @@ Archon is made up of the follow:
 * [[Firefly III]]
 * [[FreePBX]]
 
-# Support Software
+## Support Software
 * [[AMD]] (Automated Music Download)
 * AMTD (Automated Movie Trailer Download)
 * AMVD (Automated Music Video Download)
@@ -66,7 +78,7 @@ Archon is made up of the follow:
 * [[YouMe]]
 * [[ZeroTier]]
 
-# Client Software
+## Client Software
 * [[JDownloader2 Clients]]
 * [[Jellyfin Clients]]
 * [[Moonlight Clients]]
