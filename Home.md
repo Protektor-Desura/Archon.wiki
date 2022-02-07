@@ -25,6 +25,7 @@ Archon is made up of the follow:
 * [[NextCloud]]
 * [[Home Assistant]]
 * [[Streaming Game Server]]
+* [[Mythic Table]]
 * [[Grocy]]
 * [[Firefly III]]
 * [[FreePBX]]
