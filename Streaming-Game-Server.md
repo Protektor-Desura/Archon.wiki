@@ -4,7 +4,7 @@ There are two options for streaming game servers.
 
 ## [Docker Sunshine](https://github.com/Protektor-Desura/docker-sunshine)
 
-Stream games running on Docker with hardware acceleration and low latency using [Sunshine](https://github.com/loki-47-6F-64/sunshine). Sunshine is the Linux version of the [Moonlight](https://moonlight-stream.org/) server which uses the [Nvidia Gamestream](https://www.nvidia.com/en-us/shield/support/shield-tv/gamestream/) protocol. There is a new fork of [Sunshine](https://github.com/SunshineStream/Sunshine)).
+Stream games running on Docker with hardware acceleration and low latency using [Sunshine](https://github.com/loki-47-6F-64/sunshine). Sunshine is the Linux version of the [Moonlight](https://moonlight-stream.org/) server which uses the [Nvidia Gamestream](https://www.nvidia.com/en-us/shield/support/shield-tv/gamestream/) protocol. There is a new fork of [Sunshine](https://github.com/SunshineStream/Sunshine).
 
 ## [Docker Steamlink](https://github.com/Protektor-Desura/docker-steamlink)
 
