@@ -28,7 +28,7 @@ Game consoles are electronic devices that outputs a video signal or image to dis
 
 ### Nintendo
 * Nintendo Wii (Use DLNA or Web Browser)
-* Nintendo Wii U (Web Browser)
+* Nintendo Wii U (Use Web Browser)
 
 ### PlayStation
 * PlayStation 3 (Use DLNA or Web Browser)
