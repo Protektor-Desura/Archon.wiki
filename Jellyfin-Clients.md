@@ -21,6 +21,11 @@ Desktop operating systems are environments through which the user controls a per
 # Game Consoles
 Game consoles are electronic devices that outputs a video signal or image to display a video game that can be played with a game controller.
 
+### Microsoft
+* XBox 360 (Use DLNA or Web Browser)
+* XBox One [Jellyfin Client](https://github.com/jellyfin/jellyfin-uwp)
+* XBox One [VideoTape](https://www.microsoft.com/en-us/p/videotape-a-modern-vlc-alternative/9nlvh2ll4p1z?cid=storebadge&ocid=badge&rtc=1#activetab=pivot:overviewtab)
+
 ### Nintendo
 * Nintendo Wii (Use DLNA or Web Browser)
 * Nintendo Wii U (Web Browser)
@@ -29,10 +34,6 @@ Game consoles are electronic devices that outputs a video signal or image to dis
 * PlayStation 3 (Use DLNA or Web Browser)
 * PlayStation 4 (Use DLNA or Web Browser)
 * PlayStation 5 (Use DLNA or Web Browser)
-
-### XBox One
-* [Jellyfin Client](https://github.com/jellyfin/jellyfin-uwp)
-* [VideoTape](https://www.microsoft.com/en-us/p/videotape-a-modern-vlc-alternative/9nlvh2ll4p1z?cid=storebadge&ocid=badge&rtc=1#activetab=pivot:overviewtab)
 
 # Mobile OSes
 Mobile operating systems are software that allows smartphones, tablet PCs and other devices to run applications and programs.
