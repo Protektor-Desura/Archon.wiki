@@ -1,6 +1,6 @@
 There are multiple clients that you can use to connect to Jellyfin on Desktops, Mobile, TVs and other devices.
 
-# Desktop OSes
+# Desktop OS
 Desktop operating systems are environments through which the user controls a personal computer (notebook, desktop, PC).
 
 ### Linux
@@ -35,7 +35,7 @@ Game consoles are electronic devices that outputs a video signal or image to dis
 * PlayStation 4 (Use DLNA or Web Browser)
 * PlayStation 5 (Use DLNA or Web Browser)
 
-# Mobile OSes
+# Mobile OS
 Mobile operating systems are software that allows smartphones, tablet PCs and other devices to run applications and programs.
 
 ### Amazon Fire OS
