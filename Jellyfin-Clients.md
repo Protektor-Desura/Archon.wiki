@@ -28,6 +28,7 @@ Game consoles are electronic devices that outputs a video signal or image to dis
 ### PlayStation
 * PlayStation 3 (Use DLNA or Web Browser)
 * PlayStation 4 (Use DLNA or Web Browser)
+* PlayStation 5 (Use DLNA or Web Browser)
 
 ### XBox One
 * [Jellyfin Client](https://github.com/jellyfin/jellyfin-uwp)
