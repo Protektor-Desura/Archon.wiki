@@ -60,7 +60,8 @@ Mobile operating systems are software that allows smartphones, tablet PCs and ot
 * [Jellyfin for Kodi](https://github.com/jellyfin/jellyfin-kodi)
 
 # Other
-* AirPlay
+* Apple AirPlay
+* Google Chromecast
 * [Finamp](https://f-droid.org/packages/com.unicornsonlsd.finamp) - **Android Music Player** (F-Droid Store)
 * [Finamp](https://play.google.com/store/apps/details?id=com.unicornsonlsd.finamp) - **Android Music Player** (Google Store)
 * [Gelli](https://f-droid.org/packages/com.dkanada.gramophone) - **Android Music Player** (F-Droid Store)
