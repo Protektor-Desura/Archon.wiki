@@ -1,25 +1,37 @@
 There are multiple clients that you can use to connect to Jellyfin on Desktops, Mobile, TVs and other devices.
 
-# Desktops
+# Desktop OSes
+Desktop operating systems are environments through which the user controls a personal computer (notebook, desktop, PC).
+
 ### Linux
 * [Jellyfin Media Player](https://github.com/jellyfin/jellyfin-media-player)
 * [Jellyfin MPV Shim](https://github.com/jellyfin/jellyfin-mpv-shim)
-* [Kodi](https://kodi.tv/download)
 * [Sonixd](https://github.com/jeffvli/sonixd)
 
 ### MacOS
 * [Jellyfin Media Player](https://github.com/jellyfin/jellyfin-media-player)
 * [Jellyfin MPV Shim](https://github.com/jellyfin/jellyfin-mpv-shim)
-* [Kodi](https://kodi.tv/download)
 * [Sonixd](https://github.com/jeffvli/sonixd)
 
 ### Windows
 * [Jellyfin Media Player](https://github.com/jellyfin/jellyfin-media-player)
 * [Jellyfin MPV Shim](https://github.com/jellyfin/jellyfin-mpv-shim)
-* [Kodi](https://kodi.tv/download)
 * [Sonixd](https://github.com/jeffvli/sonixd) - **Music Player**
 
-# Mobile
+# Game Consoles
+Game consoles are electronic devices that outputs a video signal or image to display a video game that can be played with a game controller.
+
+### PlayStation
+* PlayStation 3 (Use DLNA or Web Browser)
+* PlayStation 4 (Use DLNA or Web Browser)
+
+### XBox One
+* [Jellyfin Client](https://github.com/jellyfin/jellyfin-uwp)
+* [VideoTape](https://www.microsoft.com/en-us/p/videotape-a-modern-vlc-alternative/9nlvh2ll4p1z?cid=storebadge&ocid=badge&rtc=1#activetab=pivot:overviewtab)
+
+# Mobile OSes
+Mobile operating systems are software that allows smartphones, tablet PCs and other devices to run applications and programs.
+
 ### Amazon Fire OS
 * [Jellyfin Mobile](https://www.amazon.com/Jellyfin/dp/B081RFTTQ9/)
 
@@ -35,6 +47,12 @@ There are multiple clients that you can use to connect to Jellyfin on Desktops, 
 ### Sailfin
 * [Sailfin](https://openrepos.net/content/ahappyhuman/sailfin)
 
+# Kodi
+[Kodi](https://kodi.tv/download) is available as a native application for Android, Linux, Mac OS X, iOS, Raspberry Pi and Windows operating systems, running on most common processor architectures. These are plugins allowing Kodi to connect to Jellyfin.
+
+* [Jellycon](https://github.com/jellyfin/jellycon)
+* [Jellyfin for Kodi](https://github.com/jellyfin/jellyfin-kodi)
+
 # Other
 * AirPlay
 * [Finamp](https://f-droid.org/packages/com.unicornsonlsd.finamp) - **Android Music Player** (F-Droid Store)
@@ -44,6 +62,8 @@ There are multiple clients that you can use to connect to Jellyfin on Desktops, 
 * [Mopidy](https://github.com/jellyfin/mopidy-jellyfin) - **Jellyfin Extension for Mopidy Music**
 
 # TVs
+Smart TVs are televisions that have the capability to connect to the internet. There are also boxes or devices available that can be add to a TV to allow  it to connect to the internet.
+
 ### Amazon Fire OS
 * [Jellyfin TV](https://www.amazon.com/gp/aw/d/B07TX7Z725)
 * [MrMC](https://www.amazon.com/gp/product/B01ENT3I1Q/ref=mas_pm_mrmc) **Commercial**
@@ -63,16 +83,8 @@ There are multiple clients that you can use to connect to Jellyfin on Desktops, 
 ### LG WebOS
 * [LG WebOS](https://github.com/jellyfin/jellyfin-webos)
 
-### PlayStation
-* PlayStation 3 (Use DLNA or Web Browser)
-* PlayStation 4 (Use DLNA or Web Browser)
-
 ### Roku
 * [Jellyfin](https://channelstore.roku.com/details/cc5e559d08d9ec87c5f30dcebdeebc12/jellyfin)
 
 ### Samsung Tizen
 * [Samsung Tizen](https://github.com/jellyfin/jellyfin-tizen)
-
-### XBox One
-* [Jellyfin Client](https://github.com/jellyfin/jellyfin-uwp)
-* [VideoTape](https://www.microsoft.com/en-us/p/videotape-a-modern-vlc-alternative/9nlvh2ll4p1z?cid=storebadge&ocid=badge&rtc=1#activetab=pivot:overviewtab)
