@@ -21,6 +21,10 @@ Desktop operating systems are environments through which the user controls a per
 # Game Consoles
 Game consoles are electronic devices that outputs a video signal or image to display a video game that can be played with a game controller.
 
+### Nintendo
+* Nintendo Wii (Use DLNA or Web Browser)
+* Nintendo Wii U (Web Browser)
+
 ### PlayStation
 * PlayStation 3 (Use DLNA or Web Browser)
 * PlayStation 4 (Use DLNA or Web Browser)
