@@ -7,6 +7,9 @@ Temp placeholder for Network Hardware.
 * [Open Switch](https://www.openswitch.net/)
 * [Power Over Ethernet](https://en.wikipedia.org/wiki/Power_over_Ethernet)
 
+## Power Management
+* [Ethernet Power Controller 7](https://dlidirect.com/products/copy-of-ethernet-power-controller-7)
+
 ## Router
 * [Open Mesh](https://www.open-mesh.org/projects/open-mesh/wiki)
 * [OpenWRT](https://www.surfboard.com/products/cable-modems/sb8200/)
