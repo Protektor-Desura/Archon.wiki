@@ -1,4 +1,4 @@
-Equipment that should be considered for use in your home network.
+Equipment that should be considered for use in a home network.
 
 ## Cable Modem
 * [ARRIS SURFboard SB8200](https://www.surfboard.com/products/cable-modems/sb8200/)
