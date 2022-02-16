@@ -1,6 +1,6 @@
 **_Archon is in it's very early stages, and should be considered pre-Alpha at this point._**
 
-Archon is a server to manage everything in a home, while at the same time helping to removed everything from the cloud and protect a family's privacy at the same time. Archon uses all [open-source](https://en.wikipedia.org/wiki/Open-source_software) software to allow anyone to audit the software and see exactly what all the software is doing without hiding anything. A majority of the software will be installed via [docker](https://www.docker.com/) to make it easier to manage everything using the docker web interface [Portainer](https://www.portainer.io/).
+Archon is a server to manage everything in a home, while at the same time helping to removed everything from the cloud and protect a family's privacy at the same time. Archon uses [open-source](https://en.wikipedia.org/wiki/Open-source_software) software to allow anyone to audit the software and see exactly what the software is doing without hiding anything. A majority of the software will be installed via [docker](https://www.docker.com/) to make it easier to manage everything using a web interface such as [Portainer](https://www.portainer.io/).
 
 Archon is a Greek word that means "ruler". This will help you take control of your home and your internet connection.
 
