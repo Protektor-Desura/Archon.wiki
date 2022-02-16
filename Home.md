@@ -84,6 +84,7 @@ Anyone wondering why Jellyfin was chosen can look at this [[Compare Media Server
 * [[Jellyfin Clients]]
 * [[Moonlight Clients]]
 * [[NextCloud Clients]]
+* Signal Clients
 * [[Steam Link Clients]]
 * TailScale Clients
 * [[Torrent Browser Plugins]]
