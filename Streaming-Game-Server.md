@@ -10,6 +10,14 @@ Stream games running on Docker with hardware acceleration and low latency using 
 
 Stream games running on Docker with hardware acceleration and low latency using [Steam Link](https://store.steampowered.com/app/353380/Steam_Link/) protocol.
 
+## AMD Link
+
+AMD offers there own version of game streaming with [AMD Link](https://www.amd.com/en/technologies/radeon-software-amdlink).
+
+## Project Endgame
+
+Intel is releasing new GPUs, the ARC line of GPUs. It is reported that Intel will offer a streaming game option called ["Project Endgame"](https://www.intel.com/content/www/us/en/newsroom/news/intel-technology-roadmaps-milestones.html).
+
 # Gaming Devices
 * [AyaNeo 2021](https://store.ayaneo.com/products/ayaneo-2021) $925 (512GB) $1,015 (1TB)
 * [AyaNeo 2021 Pro](https://store.ayaneo.com/products/ayaneo-2021-pro) $1,315
