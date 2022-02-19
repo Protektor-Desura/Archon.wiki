@@ -7,19 +7,19 @@ Archon is a server to manage everything in a home, while at the same time helpin
 Anyone wondering why Jellyfin was chosen can look at this [[Compare Media Servers]] page. The main reason is open-source support and full client/server architecture.
 
 ## Features
-* Local cloud services
-* Local controlled home automation
+* Cloud services
+* Home automation
 * Manage grocery list and food stores
 * Manage home finances and checkbook
 * Manage home internet and physical security
 * Stream board games to clients
-* Stream live radio to client
-* Stream live TV to clients
-* Stream movies to client
-* Stream music to clients
-* Stream reading material to clients (eBooks, Magazines, Comic Books)
-* Stream TV shows to clients
-* Stream video games to clients
+* Stream live radio
+* Stream live TV
+* Stream movies
+* Stream music
+* Stream reading material (eBooks, Magazines, Comic Books)
+* Stream TV shows
+* Stream video games
 
 ## Hardware
 * [[Server]]
