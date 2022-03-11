@@ -67,6 +67,7 @@ Mobile operating systems are software that allows smartphones, tablet PCs and ot
 * [Gelli](https://f-droid.org/packages/com.dkanada.gramophone) - **Android Music Player** (F-Droid Store)
 * [Jellysub](https://github.com/nvllsvm/jellysub) - **Server to add Subsonic Clients to Jellyfin**
 * [Mopidy](https://github.com/jellyfin/mopidy-jellyfin) - **Jellyfin Extension for Mopidy Music**
+* [Symfonik](https://play.google.com/store/apps/details?id=app.symfonik.music.player) - **Commercial Android Music Player** (Google Stoer
 
 # TVs
 Smart TVs are televisions that have the capability to connect to the internet. There are also boxes or devices available that can be add to a TV to allow  it to connect to the internet.
