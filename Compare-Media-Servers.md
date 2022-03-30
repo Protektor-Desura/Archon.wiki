@@ -150,6 +150,13 @@
 		<td><p>No</p></td>
 		<td><p>No</p></td>
 	</tr>
+        <tr>
+                <td><p>Intro Skipping</p></td>
+                <td><p><a href="https://github.com/mueslimak3r/tv-intro-detection">Yes</a></p></td>
+                <td><p>No</p></td>
+                <td><p><a href="https://support.plex.tv/articles/skip-content/">Yes</a></p></td>
+		<td><p><a href="https://emby.media/community/index.php?/topic/101687-introskip-instructions-beta-releases/">Yes</a></p></td>
+		<td><p>No</p></td>
 	<tr>
 		<td><p>LDAP Support</p></td>
 		<td><p><a href="https://github.com/jellyfin/jellyfin-plugin-ldapauth">Yes</a></p></td>
