@@ -133,6 +133,13 @@ N0tflix (SEEMS BROKEN CURRENTLY) - https://raw.githubusercontent.com/n0tMaster/n
 * Yify: Plugin for subtitles downloads from YIFY
 * Imvdb: Metadata for music videos from Imvdb
 
+n0tFlix - https://github.com/n0tOdd/n0tFlix/raw/main/Manifest/n0tFlix-Manifest-Template.json
+* Addic7ed: Plugin for subtitles downloads from Addic7ed
+* NRK: Plugin for access to all the content from https://tv.nrk.no
+* TvSubtitles: Plugin for subtitles downloads from TvSubtitles
+* Yifi: Plugin for subtitles downloads from Yifi
+* YoutubeDL API: Plugin for accessing Youtube API
+
 PhoenixAdult - https://raw.githubusercontent.com/DirtyRacer1337/Jellyfin.Plugin.PhoenixAdult/master/manifest.json
 * PhoenixAdult: Metadata provider for Adult content
 
@@ -141,13 +148,6 @@ AnilistSync - https://raw.githubusercontent.com/ARufenach/AnilistSync/master/man
 
 Saggis - https://repo.saggis.com/jellyfin/manifest.json
 * SSO Authentication: Plugin in for Single Sign-On authentication
-
-n0tFlix - https://github.com/n0tOdd/n0tFlix/raw/main/Manifest/n0tFlix-Manifest-Template.json
-* Addic7ed: Plugin for subtitles downloads from Addic7ed
-* NRK: Plugin for access to all the content from https://tv.nrk.no
-* TvSubtitles: Plugin for subtitles downloads from TvSubtitles
-* Yifi: Plugin for subtitles downloads from Yifi
-* YoutubeDL API: Plugin for accessing Youtube API
 
 Knackebrot - https://raw.githubusercontent.com/knackebrot/jellyfin-repo/master/manifest.json
 * VuPlus: Watch channels, schedule and watch recordings from your Enigma 2 based receiver with OpenWebif
