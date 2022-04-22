@@ -19,6 +19,7 @@
 * Quick-Start Guide
 * Step by Step Guide to Setup
 * Common Configurations
+* [[Jellyfin Plugin Repositories]]
 
 ## Administrator Documentation
 
