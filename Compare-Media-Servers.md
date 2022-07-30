@@ -235,7 +235,7 @@
 		<td><p><a href="https://kodi.wiki/view/Music_tagging">Yes</a></p></td>
 		<td><p><a href="https://support.plex.tv/articles/categories/your-media/naming-and-organizing-music-media/">Yes</a></p></td>
 		<td><p><a href="https://support.emby.media/support/solutions/articles/44001159113-music-naming">Yes</a></p></td>
-		<td><p>No</p></td>
+		<td><p><a href="https://getchannels.com/2022/03/23/video-imports/">Yes</a></p></td>
 	</tr>
 	<tr>
 		<td><p>Music Video Support</p></td>
