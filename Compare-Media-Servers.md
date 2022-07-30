@@ -307,7 +307,7 @@
 		<td><p>No</p></td>
 		<td><p><a href="https://www.plex.tv/">Yes</a></p></td>
 		<td><p><a href="https://emby.media/connect.html">Yes</a></p></td>
-		<td><p>No</p></td>
+		<td><p><a href="https://getchannels.com/docs/articles/how-to/stream-remotely/">Yes</a></p></td>
 	</tr>
 	<tr>
 		<td><p>Server Backup</p></td>
