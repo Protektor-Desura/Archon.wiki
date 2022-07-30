@@ -828,7 +828,7 @@
 		<td><p><a href="https://kodi.tv/addons/matrix/metadata.tvshows.themoviedb.org.python">Yes</a></p></td>
 		<td><p>Yes</p></td>
 		<td><p>Yes</p></td>
-		<td><p>No</p></td>
+		<td><p>Yes</p></td>
 	</tr>
 	<tr>
 		<td><p><a href="https://trakt.tv/">Trakt</a></p></td>
