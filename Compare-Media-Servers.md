@@ -116,7 +116,7 @@
 		<td><p><a href="https://kodi.wiki/view/Favourites">Yes</a></p></td>
 		<td><p>No</p></td>
 		<td><p><a href="https://emby.media/community/index.php?/topic/99976-favorites/">Yes</a></p></td>
-		<td><p>No</p></td>
+		<td><p><a href="https://getchannels.com/docs/apps/usage/favorites/">Yes</a></p></td>
 	</tr>
 	<tr>
 		<td><p>Game Support</p></td>
