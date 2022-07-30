@@ -1,7 +1,7 @@
 <p>Some links have been included to show where some of the information came from, especially on the pricing. The links should show current pricing.</p>
 <p>There are pieces of information that could not be found, so they are set to no, until proof/links can be provided. If there is any wrong or missing information send the correct information please.</p>
 <p>There are several issues for Live TV streaming because <a href="https://www.ffmpeg.org/">FFmpeg</a> does not have full <a href="https://datatracker.ietf.org/doc/html/rfc7933">RFC-7933</a> and <a href="https://datatracker.ietf.org/doc/html/rfc8216">RFC-8216</a> support, so some live streams do not play properly.</p>
-<p><a href="https://en.wikipedia.org/wiki/Dolby_AC-4">Dolby AC-4</a> and <a href="https://en.wikipedia.org/wiki/MPEG-H_3D_Audio">MPEG-H 3D</a> audio support is missing from FFmpeg in order to be able to record and play back <a href="https://en.wikipedia.org/wiki/ATSC_3.0">ATSC 3.0</a> over the air 4K broadcasts as well.</p>
+<p><a href="https://en.wikipedia.org/wiki/Dolby_AC-4">Dolby AC-4</a> and <a href="https://en.wikipedia.org/wiki/MPEG-H_3D_Audio">MPEG-H 3D</a> audio support is missing from <a href="https://www.ffmpeg.org/">FFmpeg</a> in order to be able to record and play back <a href="https://en.wikipedia.org/wiki/ATSC_3.0">ATSC 3.0</a> over the air 4K broadcasts as well.</p>
 <p>It is recommended if you are interested in 4K TV that you check to see what areas are broadcasting in ASTC 3.0 in the <a href="https://www.atsc.org/nextgen-tv/deployments/">USA</a>.</p>
 <br>
 <br>
