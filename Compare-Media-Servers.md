@@ -203,7 +203,7 @@
 		<td><p>No</p></td>
 		<td><p><a href="https://support.plex.tv/articles/201082477-quick-guide-to-mobile-sync/">License</a></p></td>
 		<td><p><a href="https://emby.media/community/index.php?/topic/22112-sync/">License</a></p></td>
-		<td><p>No</p></td>
+		<td><p><a href="https://getchannels.com/2022/04/12/offline-downloads/">Yes</a></p></td>
 	</tr>
 	<tr>
 		<td><p>Movie Support</p></td>
