@@ -313,7 +313,7 @@
 		<td><p>Server Backup</p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
-		<td><p>No</p></td>
+		<td><p><a href="https://support.plex.tv/articles/202197488-scheduled-server-maintenance/">Yes></a></p></td>
 		<td><p><a href="https://support.emby.media/support/solutions/articles/44001159936-configuration-backup">License</a></p></td>
 		<td><p>No</p></td>
 	</tr>
