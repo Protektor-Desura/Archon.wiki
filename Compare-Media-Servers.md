@@ -1059,7 +1059,7 @@
 		<td><p>No</p></td>
 		<td><p><a href="https://github.com/croneter/PlexKodiConnect">PlexKodiConnect/Free</a></p></td>
 		<td><p><a href="https://github.com/faush01/plugin.video.embycon">Embycon/Free</a></p></td>
-		<td><p>No</p></td>
+		<td><p><a href="https://community.getchannels.com/t/kodi-add-on/9478/466">Yes</a></p></td>
 	</tr>
 	<tr>
 		<td><p>LenovoMirage Solo VR</p></td>
@@ -1155,7 +1155,7 @@
 		<td><p>No</p></td>
 		<td><p>Free</p></td>
 		<td><p><a href="https://emby.media/emby-web-client.html">Free</a></p></td>
-		<td><p>No</p></td>
+		<td><p>Yes</p></td>
 	</tr>
 	<tr>
 		<td><p>WebOS(LG TV)</p></td>
