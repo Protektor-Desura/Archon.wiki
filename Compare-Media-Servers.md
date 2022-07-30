@@ -772,7 +772,7 @@
 		<td><p><a href="https://kodi.tv/addons/matrix/plugin.video.plutotv">Yes</a></p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
-		<td><p>No</p></td>
+		<td><p><a href="https://community.getchannels.com/t/pluto-for-channels/24870">Yes</a></p></td>
 	</tr>
 	<tr>
 		<td><p><a href="https://www.samsung.com/us/televisions-home-theater/tvs/tvplus/">Samsung Live TV</a></p></td>
@@ -796,7 +796,7 @@
 		<td><p><a href="https://www.matthuisman.nz/2020/10/stirr-kodi-add-on.html">3rd Party Plugin</a></p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
-		<td><p>No</p></td>
+		<td><p><a href="https://community.getchannels.com/t/stirr-for-channels/27140">Yes</a></p></td>
 	</tr>
 	<tr>
 		<td><p><a href="https://tidal.com/">Tidal</a><br>(Requires Subscription)</p></td>
