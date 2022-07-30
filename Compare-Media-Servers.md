@@ -289,7 +289,7 @@
 		<td><p>Podcast Support</p></td>
 		<td><p><a href="https://github.com/akhilrex/podgrab">3rd Party Add-on/Free</a></p></td>
 		<td><p><a href="https://kodi.wiki/view/Add-on:Apple_iTunes_Podcasts">Yes</a></p></td>
-		<td><p><a href="https://www.plex.tv/music/podcasts/">Yes</a></p></td>
+		<td><p><a href="https://forums.plex.tv/t/podcasts-and-web-shows-are-going-away-on-april-15-2022/787096">No</a></p></td>
 		<td><p><a href="https://emby.media/community/index.php?/topic/93142-how-does-the-podcast-plugin-work/">Yes</a></p></td>
 		<td><p>No</p></td>
 	</tr>
