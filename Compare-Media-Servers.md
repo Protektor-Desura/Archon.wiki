@@ -299,7 +299,7 @@
 		<td><p>No</p></td>
 		<td><p><a href="https://support.plex.tv/articles/manage-recommendations/">Yes</a></p></td>
 		<td><p>Yes</p></td>
-		<td><p>No</p></td>
+		<td><p><a href="https://getchannels.com/on-later/">Yes</a></p></td>
 	</tr>
 	<tr>
 		<td><p>Remote Login Server</p></td>
