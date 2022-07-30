@@ -504,7 +504,7 @@
 		<td><p>No</p></td>
 		<td><p><a href="https://play.google.com/store/apps/details?id=com.plexapp.mediaserver.smb&hl=en_US&gl=US">Yes</a></p></td>
 		<td><p><a href="https://emby.media/server-android.html">Yes</a></p></td>
-		<td><p>No</p></td>
+		<td><p><a href="https://getchannels.com/dvr-server/#nvidiashield">Yes</a></p></td>
 	</tr>
 	<tr>
 		<td><p><a href="https://www.openmediavault.org/">Open Media Vault</a></p></td>
