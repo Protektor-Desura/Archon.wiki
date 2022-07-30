@@ -84,7 +84,7 @@
 		<td><p><a href="https://kodi.wiki/view/Movie_sets">Yes</a></p></td>
 		<td><p><a href="https://support.plex.tv/articles/201273953-collections/">Yes</a></p></td>
 		<td><p><a href="https://support.emby.media/support/solutions/articles/44001159487-collections">Yes</a></p></td>
-		<td><p>No</p></td>
+		<td><p><a href="https://getchannels.com/library-collections/">Yes</a></p></td>
 	</tr>
 	<tr>
 		<td><p>Comic Book Support</p></td>
