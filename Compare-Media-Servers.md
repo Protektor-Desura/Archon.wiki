@@ -131,7 +131,7 @@
 		<td><p><a href="https://jellyfin.org/posts/jellyfin-10-6-0/">SyncPlay/Free</a></p></td>
 		<td><p>No</p></td>
 		<td><p><a href="https://support.plex.tv/articles/watch-together/">Watch Together/License</a></p></td>
-		<td><p>No</p></td>
+		<td><p><a href="https://github.com/cameronurnes/emby-sync">Limited/Free</a></p></td>
 		<td><p>No</p></td>
 	</tr>
 	<tr>
