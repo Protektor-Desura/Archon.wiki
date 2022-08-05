@@ -14,6 +14,7 @@
 		<td><p><a href="https://www.plex.tv/"><b>Plex</b></a></p></td>
 		<td><p><a href="https://emby.media/"><b>Emby</b></a></p></td>
 		<td><p><a href="https://getchannels.com/"><b>Channels DVR</b></a></p></td>
+		<td><p><a href="https://www.stremio.com/"><b>Stremio</b></a></p></td>
 	</tr>
 	<tr>
 		<td><p>License</p></td>
