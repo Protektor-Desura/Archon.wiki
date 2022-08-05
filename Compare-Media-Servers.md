@@ -23,6 +23,7 @@
 		<td><p><a href="https://www.plex.tv/about/privacy-legal/plex-terms-of-service/">Full Commercial</a></p></td>
 		<td><p><a href="https://emby.media/license.html">Full Commercial</a></p></td>
 		<td><p><a href="https://getchannels.com/get/">Full Commercial</a></p></td>
+		<td><p><a href="https://github.com/Stremio/stremio-core/blob/development/LICENSE.md">MIT</a></p></td>
 	</tr>
 	<tr>
 		<td><p>Client/Server</p></td>
@@ -31,9 +32,11 @@
 		<td><p>Yes</p></td>
 		<td><p>Yes</p></td>
 		<td><p>Yes</p></td>
+		<td><p>Yes</p></td>
 	</tr>
 	<tr>
 		<td><p>4K Support</p></td>
+		<td><p>Yes</p></td>
 		<td><p>Yes</p></td>
 		<td><p>Yes</p></td>
 		<td><p>Yes</p></td>
@@ -47,12 +50,14 @@
 		<td><p>No</p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
+		<td><p>No</p></td>
 	<tr>
 		<td><p>AV1 Support</p></td>
 		<td><p><a href="https://jellyfin.org/docs/general/clients/codec-support.html">Yes</a></p></td>
 		<td><p><a href="https://www.xda-developers.com/kodi-19-adds-support-for-av1-decoding-hdr10-dolby-vision-tvos-and-more/">Yes</a></p></td>
 		<td><p><a href="https://support.plex.tv/articles/203824396-what-media-formats-are-supported/">No</a></p></td>
 		<td><p><a href="https://emby.media/community/index.php?/topic/90325-av1-support/">Yes</a></p></td>
+		<td><p>No</p></td>
 		<td><p>No</p></td>
 	</tr>
 	<tr>
@@ -62,6 +67,7 @@
 		<td><p>No</p></td>
 		<td><p><a href="https://emby.media/community/index.php?/topic/85623-some-audiobook-stuff-again/">Yes</a></p></td>
 		<td><p>No</p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p>Bandwidth Limiting</p></td>
@@ -69,6 +75,7 @@
 		<td><p>No</p></td>
 		<td><p>Yes</p></td>
 		<td><p>Yes</p></td>
+		<td><p>No</p></td>
 		<td><p>No</p></td>
 	</tr>
 	<tr>
@@ -78,6 +85,7 @@
 		<td><p><a href="https://www.reddit.com/r/PleX/comments/m7qabw/plex_camera_upload_no_longer_supported/">No</a></p></td>
 		<td><p><a href="https://support.emby.media/support/solutions/articles/44001159382-camera-upload">License</a></p></td>
 		<td><p>No</p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p>Collections</p></td>
@@ -86,10 +94,12 @@
 		<td><p><a href="https://support.plex.tv/articles/201273953-collections/">Yes</a></p></td>
 		<td><p><a href="https://support.emby.media/support/solutions/articles/44001159487-collections">Yes</a></p></td>
 		<td><p><a href="https://getchannels.com/library-collections/">Yes</a></p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p>Comic Book Support</p></td>
 		<td><p><a href="https://github.com/jellyfin/jellyfin-plugin-bookshelf">Yes</a></p></td>
+		<td><p>No</p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
@@ -102,10 +112,12 @@
 		<td><p><a href="https://support.plex.tv/articles/115003944134-removing-commercials/">License</a></p></td>
 		<td><p>No</p></td>
 		<td><p><a href="https://getchannels.com/get/">License</a></p></td>
+		<td><p>No</p></td>
 	</tr>	
 	<tr>
 		<td><p>E-Book Support</p></td>
 		<td><p><a href="https://github.com/jellyfin/jellyfin-plugin-bookshelf>">Yes</a></p></td>
+		<td><p>No</p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
@@ -118,6 +130,7 @@
 		<td><p>No</p></td>
 		<td><p><a href="https://emby.media/community/index.php?/topic/99976-favorites/">Yes</a></p></td>
 		<td><p><a href="https://getchannels.com/docs/apps/usage/favorites/">Yes</a></p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p>Game Support</p></td>
@@ -125,6 +138,7 @@
 		<td><p><a href="https://kodi.tv/addons/matrix/game.libretro">Yes</a></p></td>
 		<td><p><a href="https://www.plex.tv/arcade/">$2.99/Month</p></td>
 		<td><p><a href="https://emby.media/community/index.php?/topic/68522-gamebrowser-plugin-broken-since-upgrade-to-4002/">Broken</a></p></td>
+		<td><p>No</p></td>
 		<td><p>No</p></td>
 	</tr>
 	<tr>
@@ -134,6 +148,7 @@
 		<td><p><a href="https://support.plex.tv/articles/watch-together/">Watch Together/License</a></p></td>
 		<td><p><a href="https://github.com/cameronurnes/emby-sync">Limited/Free</a></p></td>
 		<td><p>No</p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p>Hardware Transcoding</p></td>
@@ -142,11 +157,13 @@
 		<td><p><a href="https://support.plex.tv/articles/115002178853-using-hardware-accelerated-streaming/">License</a></p></td>
 		<td><p><a href="https://support.emby.media/support/solutions/articles/44001160148-hardware-acceleration-overview">License</a></p></td>
 		<td><p><a href="https://getchannels.com/get/">License</a></p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p>Internet Radio Support</p></td>
 		<td><p><a href="https://jellyfin.org/docs/general/server/media/internet-radio.html">Yes</a></p></td>
 		<td><p><a href="https://kodi.wiki/view/Add-on:Radio">Yes</a></p></td>
+		<td><p>No</p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
@@ -158,12 +175,14 @@
                 <td><p><a href="https://support.plex.tv/articles/skip-content/">Yes</a></p></td>
 		<td><p><a href="https://emby.media/community/index.php?/topic/101687-introskip-instructions-beta-releases/">Yes</a></p></td>
 		<td><p>No</p></td>
+		<td><p>No</p></td>
 	<tr>
 		<td><p>LDAP Support</p></td>
 		<td><p><a href="https://github.com/jellyfin/jellyfin-plugin-ldapauth">Yes</a></p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
 		<td><p><a href="https://emby.media/introducing-ldap-support-for-emby.html">License</a></p></td>
+		<td><p>No</p></td>
 		<td><p>No</p></td>
 	</tr>
 	<tr>
@@ -173,6 +192,7 @@
 		<td><p><a href="https://www.plex.tv/tv/">License</a></p></td>
 		<td><p><a href="https://support.emby.media/support/solutions/articles/44001160415-live-tv-setup">License</p></td>
 		<td><p><a href="https://getchannels.com/live-tv/">License</a></p></td>
+		<td><p>Yes</p></td>
 	</tr>
 	<tr>
 		<td><p>Lyrics</p></td>
@@ -181,10 +201,12 @@
 		<td><p><a href="https://support.plex.tv/articles/215238778-automatic-lyrics-from-lyricfind/">License</a></p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p>Magazine Support</p></td>
 		<td><p><a href="https://github.com/jellyfin/jellyfin-plugin-bookshelf">Yes</a></p></td>
+		<td><p>No</p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
@@ -197,6 +219,7 @@
 		<td><p><a href="https://support.plex.tv/articles/214079318-media-optimizer-overview/">License</a></p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p>Mobile Sync</p></td>
@@ -205,6 +228,7 @@
 		<td><p><a href="https://support.plex.tv/articles/201082477-quick-guide-to-mobile-sync/">License</a></p></td>
 		<td><p><a href="https://emby.media/community/index.php?/topic/22112-sync/">License</a></p></td>
 		<td><p><a href="https://getchannels.com/2022/04/12/offline-downloads/">Yes</a></p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p>Movie Support</p></td>
@@ -213,10 +237,12 @@
 		<td><p><a href="https://support.plex.tv/articles/naming-and-organizing-your-movie-media-files/">Yes</a></p></td>
 		<td><p><a href="https://support.emby.media/support/solutions/articles/44001159102-movie-naming">Yes</a></p></td>
 		<td><p>Yes</p></td>
+		<td><p><a href="https://www.stremio.com/">Yes</a></p></td>
 	</tr>
 	<tr>
 		<td><p>Multiple Plugin Repositories</p></td>
 		<td><p><a href="https://jellyfin.org/docs/general/server/plugins/index.html">Yes</a></p></td>
+		<td><p>No</p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
@@ -229,6 +255,7 @@
 		<td><p><a href="https://support.plex.tv/articles/203948776-managed-users/">License</a></p></td>
 		<td><p><a href="https://emby.media/community/index.php?/blogs/entry/177-manage-your-home-with-emby-users/">Yes</a></p></td>
 		<td><p>License</p></td>
+		<td><p><a href="https://www.stremio.com/">Yes</a></p></td>
 	</tr>
 	<tr>
 		<td><p>Music Support</p></td>
@@ -237,6 +264,7 @@
 		<td><p><a href="https://support.plex.tv/articles/categories/your-media/naming-and-organizing-music-media/">Yes</a></p></td>
 		<td><p><a href="https://support.emby.media/support/solutions/articles/44001159113-music-naming">Yes</a></p></td>
 		<td><p><a href="https://getchannels.com/2022/03/23/video-imports/">Yes</a></p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p>Music Video Support</p></td>
@@ -244,6 +272,7 @@
 		<td><p><a href="https://kodi.wiki/view/Music_videos">Yes</a></p></td>
 		<td><p><a href="https://support.plex.tv/articles/205568377-adding-local-artist-and-music-videos/">Yes</a></p></td>
 		<td><p><a href="https://emby.media/community/index.php?/topic/89350-music-video-naming/">Yes</a></p></td>
+		<td><p>No</p></td>
 		<td><p>No</p></td>
 	</tr>
 	<tr>
@@ -253,6 +282,7 @@
 		<td><p><a href="https://support.plex.tv/articles/201018507-download-media/">License</a></p></td>
 		<td><p><a href="https://emby.media/community/index.php?/topic/84314-download-media-on-devices-iphone-etc/">License</a></p></td>
 		<td><p>No</p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p>Parent Controls</p></td>
@@ -260,6 +290,7 @@
 		<td><p><a href="https://kodi.wiki/view/Parental_controls">Yes</a></p></td>
 		<td><p><a href="https://support.plex.tv/articles/parental-controls/">License</a></p></td>
 		<td><p><a href="https://support.emby.media/support/solutions/articles/44001160251-parental-controls">Yes</a></p></td>
+		<td><p>No</p></td>
 		<td><p>No</p></td>
 	</tr>
 	<tr>
@@ -269,6 +300,7 @@
 		<td><p><a href="https://support.plex.tv/articles/227715247-server-settings-bandwidth-and-transcoding-limits/">License</a></p></td>
 		<td><p><a href="https://emby.media/community/index.php?/topic/88203-set-bandwidth-limit-outside-network-only/">License</a></p></td>
 		<td><p>No</p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p>Photo Albums</p></td>
@@ -276,6 +308,7 @@
 		<td><p><a href="https://kodi.wiki/view/Pictures">Yes</a></p></td>
 		<td><p><a href="https://www.plex.tv/your-media/photos-videos/">License</a></p></td>
 		<td><p><a href="https://emby.media/community/index.php?/topic/24433-photo-albums-how-does-it-work/">Yes</a></p></td>
+		<td><p>No</p></td>
 		<td><p>No</p></td>
 	</tr>
 	<tr>
@@ -285,6 +318,7 @@
 		<td><p><a href="https://www.plex.tv/blog/subtitles-and-sunsets-big-improvements-little-housekeeping/">No</a></p></td>
 		<td><p><a href="https://emby.media/community/index.php?/forum/46-plugins/">Yes</a></p></td>
 		<td><p>No</p></td>
+		<td><p><a href="https://www.stremio.com/">Yes</a></p></td>
 	</tr>
 	<tr>
 		<td><p>Podcast Support</p></td>
@@ -293,6 +327,7 @@
 		<td><p><a href="https://forums.plex.tv/t/podcasts-and-web-shows-are-going-away-on-april-15-2022/787096">No</a></p></td>
 		<td><p><a href="https://emby.media/community/index.php?/topic/93142-how-does-the-podcast-plugin-work/">Yes</a></p></td>
 		<td><p>No</p></td>
+		<td><p><a href="https://www.stremio.com/">Yes</a></p></td>
 	</tr>
 	<tr>
 		<td><p>Recommend & Discover</p></td>
@@ -309,6 +344,7 @@
 		<td><p><a href="https://www.plex.tv/">Yes</a></p></td>
 		<td><p><a href="https://emby.media/connect.html">Yes</a></p></td>
 		<td><p><a href="https://getchannels.com/docs/articles/how-to/stream-remotely/">Yes</a></p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p>Server Backup</p></td>
@@ -316,6 +352,7 @@
 		<td><p>No</p></td>
 		<td><p><a href="https://support.plex.tv/articles/202197488-scheduled-server-maintenance/">Yes</a></p></td>
 		<td><p><a href="https://support.emby.media/support/solutions/articles/44001159936-configuration-backup">License</a></p></td>
+		<td><p>No</p></td>
 		<td><p>No</p></td>
 	</tr>
 	<tr>
@@ -325,12 +362,14 @@
 		<td><p><a href="https://support.plex.tv/articles/200871837-status-and-dashboard/">License</a>, <a href="https://tautulli.com/">Tautulli/Free</a></p></td>
 		<td><p><a href="https://emby.media/community/index.php?/topic/80005-statistics-plugin/">Yes</a>, <a href="https://github.com/mregni/EmbyStat">EmbyStat/Free</a></p></td>
 		<td><p>No</p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p>Sharing Libraries</p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
 		<td><p><a href="https://support.plex.tv/articles/201105738-creating-and-managing-server-shares/">Yes</a></p></td>
+		<td><p>No</p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
 	</tr>
@@ -341,6 +380,7 @@
 		<td><p>No</p></td>
 		<td><p><a href="https://emby.media/community/index.php?/topic/14295-set-simultaneous-connect-limit-for-users/page/7/">Yes</a></p></td>
 		<td><p>No</p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p>Smart Home/Voice Control</p></td>
@@ -348,6 +388,7 @@
 		<td><p>No</p></td>
 		<td><p><a href="https://support.plex.tv/articles/115000320808-getting-started-with-alexa-voice-control/">Alexa/License</a>, <a href="https://github.com/maykar/plex_assistant">Google/Free</a></p></td>
 		<td><p><a href="https://support.emby.media/support/solutions/articles/44001160798-amazon-alexa">Alexa/License</a>, <a href="https://emby.media/hey-google-whats-your-coolest-new-app.html">Google/License</a></p></td>
+		<td><p>No</p></td>
 		<td><p>No</p></td>
 	</tr>
 	<tr>
@@ -357,12 +398,14 @@
 		<td><p><a href="https://support.plex.tv/articles/201448016-how-do-i-add-theme-music-for-a-tv-show/">Yes/Songs only</a></p></td>
 		<td><p><a href="https://emby.media/community/index.php?/topic/1069-tv-theme-music-plugin/">License</a></p></td>
 		<td><p>No</p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p><a href="https://tidal.com/">TIDAL Music</a><br>(Requires Subscription)</p></td>
 		<td><p><a href="https://github.com/RandomNinjaAtk/docker-atd">3rd Party Add-on/Free</a></p></td>
 		<td><p>No</p></td>
 		<td><p><a href="https://support.plex.tv/articles/adding-tidal-subscriptions-to-plex/">License</a></p></td>
+		<td><p>No</p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
 	</tr>
@@ -373,6 +416,7 @@
 		<td><p><a href="https://support.plex.tv/articles/hdr-to-sdr-tone-mapping/">Yes</a></p></td>
 		<td><p><a href="https://emby.media/community/index.php?/topic/55872-tone-mapping-in-transcoding-hdr-for-playback-on-sdr-screens/page/14/">Yes</a></p></td>
 		<td><p>No</p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p>Tonemapping GPU</p></td>
@@ -380,6 +424,7 @@
 		<td><p><a href="https://kodi.wiki/view/Video_playback">Yes</a></p></td>
 		<td><p><a href="https://support.plex.tv/articles/hdr-to-sdr-tone-mapping/">Yes</a></p></td>
 		<td><p><a href="https://emby.media/community/index.php?/topic/55872-tone-mapping-in-transcoding-hdr-for-playback-on-sdr-screens/page/14/">Yes</a></p></td>
+		<td><p>No</p></td>
 		<td><p>No</p></td>
 	</tr>
 	<tr>
@@ -389,6 +434,7 @@
 		<td><p><a href="https://support.plex.tv/articles/local-files-for-trailers-and-extras/">Yes</a></p></td>
 		<td><p><a href="https://jellyfin.org/docs/general/server/media/movies.html">Yes</a></p></td>
 		<td><p>No</p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p>Tuner Sharing</p></td>
@@ -397,6 +443,7 @@
 		<td><p>No</p></td>
 		<td><p>No</p></td>
 		<td><p><a href="https://getchannels.com/get/">License</a></p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p>TV Episode Support</p></td>
@@ -405,6 +452,7 @@
 		<td><p><a href="https://support.plex.tv/articles/naming-and-organizing-your-tv-show-files/">Yes</a></p></td>
 		<td><p><a href="https://support.emby.media/support/solutions/articles/44001159110-tv-naming">Yes</a></p></td>
 		<td><p>Yes</p></td>
+		<td><p><a href="https://www.stremio.com/">Yes</a></p></td>
 	</tr>
 	<tr>
 		<td><p>TV Guide Data</p></td>
@@ -413,6 +461,7 @@
 		<td><p><a href="https://www.plex.tv/tv/">License</a></p></td>
 		<td><p><a href="https://emby.media/community/index.php?/forum/182-emby-guide-data/">License</a></p></td>
 		<td><p>Yes</p></td>
+		<td><p><a href="https://www.stremio.com/">Yes</a></p></td>
 	</tr>
 	<tr>
 		<td><p>Virtual Reality</p></td>
@@ -421,9 +470,11 @@
 		<td><p><a href="https://www.plex.tv/your-media/virtual-reality/">License</a></p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p>Video Chapters Metadata DL</p></td>
+		<td><p>No</p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
@@ -451,6 +502,7 @@
 		<td><p><a href="https://play.google.com/store/apps/details?id=com.plexapp.mediaserver.smb&hl=en_US&gl=US">Yes</a></p></td>
 		<td><p><a href="https://emby.media/server-android.html">Yes</a></p></td>
 		<td><p>No</p></td>
+		<td><p><a href="https://www.stremio.com/downloads">Yes</a></p></td>
 	</tr>
 	<tr>
 		<td><p><a href="https://www.asustor.com/en/">Asusor</a></p></td>
@@ -459,6 +511,7 @@
 		<td><p><a href="https://www.plex.tv/media-server-downloads/">Yes</p></td>
 		<td><p><a href="https://emby.media/asustor-server.html">Yes</a></p></td>
 		<td><p><a href="https://getchannels.com/dvr-server/">Yes</a></p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p><a href="https://www.docker.com/">Docker</a></p></td>
@@ -467,6 +520,7 @@
 		<td><p><a href="https://www.plex.tv/media-server-downloads/">Yes</a></p></td>
 		<td><p><a href="https://emby.media/docker-server.html">Yes</a></p></td>
 		<td><p><a href="https://getchannels.com/dvr-server/">Yes</a></p></td>
+		<td><p><a href="https://github.com/sleeyax/stremio-streaming-server">Yes</a></p></td>
 	</tr>
 	<tr>
 		<td><p><a href="https://www.freebsd.org/">FreeBSD</a></p></td>
@@ -475,6 +529,7 @@
 		<td><p><a href="https://www.plex.tv/media-server-downloads/">Yes</a></p></td>
 		<td><p><a href="https://emby.media/freebsd-server.html">Yes</a></p></td>
 		<td><p><a href="https://getchannels.com/dvr-server/">Yes</a></p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p><a href="https://ubuntu.com/">Linux</a></p></td>
@@ -483,6 +538,7 @@
 		<td><p><a href="https://www.plex.tv/media-server-downloads/">Yes</a></p></td>
 		<td><p><a href="https://emby.media/linux-server.html">Yes</a></p></td>
 		<td><p><a href="https://getchannels.com/dvr-server/">Yes</a></p></td>
+		<td><p><a href="https://www.stremio.com/downloads">Yes</a></p></td>
 	</tr>
 	<tr>
 		<td><p><a href="https://www.apple.com/macos/">MacOS</a></p></td>
@@ -491,6 +547,7 @@
 		<td><p><a href="https://www.plex.tv/media-server-downloads/">Yes</a></p></td>
 		<td><p><a href="https://emby.media/mac-server.html">Yes</a></p></td>
 		<td><p><a href="https://getchannels.com/dvr-server/">Yes</a></p></td>
+		<td><p><a href="https://www.stremio.com/downloads">Yes</a></p></td>
 	</tr>
 	<tr>
 		<td><p><a href="https://www.readynas.com">Netgear ReadyNAS</a></p></td>
@@ -499,6 +556,7 @@
 		<td><p><a href="https://www.plex.tv/media-server-downloads/">Yes</a></p></td>
 		<td><p><a href="https://emby.media/netgear-server.html">Yes</a></p></td>
 		<td><p><a href="https://getchannels.com/dvr-server/">Yes</a></p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p><a href="https://www.nvidia.com/en-us/shield/">Nvidia Shield</a></p></td>
@@ -507,6 +565,7 @@
 		<td><p><a href="https://play.google.com/store/apps/details?id=com.plexapp.mediaserver.smb&hl=en_US&gl=US">Yes</a></p></td>
 		<td><p><a href="https://emby.media/server-android.html">Yes</a></p></td>
 		<td><p><a href="https://getchannels.com/dvr-server/#nvidiashield">Yes</a></p></td>
+		<td><p><a href="https://www.stremio.com/downloads">Yes</a></p></td>
 	</tr>
 	<tr>
 		<td><p><a href="https://www.openmediavault.org/">Open Media Vault</a></p></td>
@@ -514,6 +573,7 @@
 		<td><p>No</p></td>
 		<td><p><a href="https://www.plex.tv/media-server-downloads/">Yes</a></p></td>
 		<td><p><a href="https://emby.media/open-media-vault-server.html">Yes</a></p></td>
+		<td><p>No</p></td>
 		<td><p>No</p></td>
 	</tr>
 	<tr>
@@ -523,6 +583,7 @@
 		<td><p><a href="https://www.plex.tv/media-server-downloads/">Yes</a></p></td>
 		<td><p><a href="https://emby.media/qnap-server.html">Yes</a></p></td>
 		<td><p><a href="https://getchannels.com/dvr-server/">Yes</a></p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p><a href="https://www.raspberrypi.org/">Rasberry Pi</a></p></td>
@@ -531,6 +592,7 @@
 		<td><p><a href="https://pimylifeup.com/raspberry-pi-plex-server/">Yes</a></p></td>
 		<td><p><a href="https://emby.media/linux-server.html">Yes</a></p></td>
 		<td><p><a href="https://getchannels.com/dvr-server/">Yes</a></p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p><a href="https://www.synology.com/en-us">Synology</a></p></td>
@@ -539,6 +601,7 @@
 		<td><p><a href="https://www.plex.tv/media-server-downloads/">Yes</a></p></td>
 		<td><p><a href="https://emby.media/synology6-server.html">Yes</a></p></td>
 		<td><p><a href="https://getchannels.com/dvr-server/">Yes</a></p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p><a href="https://www.terra-master.com/">Terra Master</a></p></td>
@@ -546,6 +609,7 @@
 		<td><p>No</p></td>
 		<td><p><a href="https://www.plex.tv/media-server-downloads/">Yes</a></p></td>
 		<td><p><a href="https://emby.media/terramaster-server.html">Yes</a></p></td>
+		<td><p>No</p></td>
 		<td><p>No</p></td>
 	</tr>
 	<tr>
@@ -555,6 +619,7 @@
 		<td><p><a href="https://www.plex.tv/media-server-downloads/">Yes</a></p></td>
 		<td><p><a href="https://emby.media/thecus-server.html">Yes</a></p></td>
 		<td><p>No</p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p><a href="https://www.truenas.com/">TrueNAS</a></p></td>
@@ -563,6 +628,7 @@
 		<td><p><a href="https://www.plex.tv/media-server-downloads/">Yes</a></p></td>
 		<td><p><a href="https://emby.media/freenas-server.html">Yes</a></p></td>
 		<td><p><a href="https://getchannels.com/dvr-server/">Yes</a></p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p><a href="https://www.westerndigital.com/products/cloud-storage/wd-my-cloud-home">WD My Cloud & My Passport</a></p></td>
@@ -571,6 +637,7 @@
 		<td><p><a href="https://www.plex.tv/media-server-downloads/">Yes</a></p></td>
 		<td><p><a href="https://emby.media/western-digital-server-os3.html">Yes</a></p></td>
 		<td><p><a href="https://getchannels.com/dvr-server/">Yes</a></p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p><a href="https://www.microsoft.com/en-us/windows/">Windows</a></p></td>
@@ -579,6 +646,7 @@
 		<td><p><a href="https://www.plex.tv/media-server-downloads/">Yes</a></p></td>
 		<td><p><a href="https://emby.media/windows-server.html">Yes</a></p></td>
 		<td><p><a href="https://getchannels.com/dvr-server/">Yes</a></p></td>
+		<td><p><a href="https://www.stremio.com/downloads">Yes</a></p></td>
 	</tr>
 </table>
 <br>
