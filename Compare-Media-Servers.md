@@ -442,6 +442,7 @@
 		<td><p><b>Plex</b></p></td>
 		<td><p><b>Emby</b></p></td>
 		<td><p><b>Channels DVR</b></p></td>
+		<td><p><b>Stremio</b></p></td>
 	</tr>
 	<tr>
 		<td><p><a href="https://www.android.com/">Android</a></p></td>
@@ -590,6 +591,7 @@
 		<td><p><b>Plex</b></p></td>
 		<td><p><b>Emby</b></p></td>
 		<td><p><b>Channels DVR</b></p></td>
+		<td><p><b>Stremio</b></p></td>
 	</tr>
 	<tr>
 		<td><p><a href="https://www.amazon.com/music/prime">Amazon Prime Music</a><br>(Requires Subscription)</p></td>
@@ -905,6 +907,7 @@
 		<td><p><b>Plex</b></p></td>
 		<td><p><b>Emby</b></p></td>
 		<td><p><b>Channels DVR</b></p></td>
+		<td><p><b>Stremio</b></p></td>
 	</tr>
 	<tr>
 		<td><p>Antennas Direct ClearStream TV Wireless</p></td>
@@ -1005,6 +1008,7 @@
 		<td><p><b><a href="https://www.plex.tv/media-server-downloads/#plex-app">Plex</a></b></p></td>
 		<td><p><b><a href="https://emby.media/download.html">Emby</a></b></p></td>
 		<td><p><b>Channels DVR</b></p></td>
+		<td><p><b>Stremio</b></p></td>
 	</tr>
 	<tr>
 		<td><p>Android</p></td>
@@ -1200,10 +1204,13 @@
 		<td><p><b>Kodi</b></p></td>
 		<td><p><b>Plex</b></p></td>
 		<td><p><b>Emby</b></p></td>
+		<td><p><b>Channels DVR</b></p></td>
+		<td><p><b>Stremio</b></p></td>
 	</tr>
 	<tr>
 		<td><p>Audiobook Client</p></td>
 		<td><p><a href="https://github.com/nvllsvm/jellysub">Subsonic</a></p></td>
+		<td><p>No</p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
@@ -1216,12 +1223,14 @@
 		<td><p>No</p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
+		<td><p>No</p></td>
 	</tr>
 	<tr>
 		<td><p>Music Clients</p></td>
 		<td><p><a href="https://github.com/UnicornsOnLSD/finamp">Finamp</a>, <a href="https://github.com/dkanada/gelli">Gelli</a>, <a href="https://github.com/m0ngr31/jellyamp">JellyAmp</a>, <a href="https://play.google.com/store/apps/details?id=com.simplecityapps.shuttle">S2Music Player</a>, <a href="https://github.com/jeffvli/sonixd">Sonixd</a>, <a href="https://github.com/nvllsvm/jellysub">Subsonic</a></p></td>
 		<td><p>No</p></td>
 		<td><p><a href="https://plexamp.com/"><font face="Liberation Sans"><font size="2" style="font-size: 10pt">Plexamp</a></p></td>
+		<td><p>No</p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
 	</tr>
@@ -1236,6 +1245,7 @@
 		<td><p><b>Plex</b></p></td>
 		<td><p><b>Emby</b></p></td>
 		<td><p><b>Channels DVR</b></p></td>
+		<td><p><b>Stremio</b></p></td>
 	</tr>
 	<tr>
 		<td><p>Monthly</p></td>
