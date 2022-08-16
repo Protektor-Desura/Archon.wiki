@@ -30,6 +30,9 @@
 - :soon: Developer claims the feature is coming soon
 - [:exclamation:<sup>0<sup>](https://github.com/HarvsG/WireGuardMeshes/blob/main/readme.md#legend) Significant exception to the feature (should link to explanation)
 
+## ZeroTier
+ZeroTier markets proprietary tools, which are licensed under a Business Source License 1.1. While you do have access the source code you are free to use it however you like.
+
 ## Disclaimer
  [WireGuard](https://wireguard.com/) is a registered trademark of Jason A. Donenfeld.
  
