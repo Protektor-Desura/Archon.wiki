@@ -31,11 +31,11 @@ Legend
 
 
 # Tailscale
-There is open-source software to replace the Tailscale control server allowing to you run and entirely open-source stack except for the Windows, MacOS and iOS clients.
+There is open-source software to replace the Tailscale control server allowing to you run and entirely open-source stack, except for the Windows, MacOS and iOS clients.
 https://github.com/juanfont/headscale
 
 # WireGuard
-[WireGuard](https://wireguard.com/) is an extremely simple yet fast and modern VPN that utilizes state-of-the-art cryptography and supports mesh networking. However by default it requires manual configuartion. As such adding a new client to the network would require the admin to update O(n<sup>2</sup>) client configurations each time they add a new client. [wg-dynamic](https://git.zx2c4.com/wg-dynamic/about/docs/idea.md) was a proposed WireGuard-native tool that would help with autoconfiguration, unfortunately development of this has gone stale.
+[WireGuard](https://wireguard.com/) is a simple, fast and modern VPN that utilizes state-of-the-art cryptography and supports mesh networking. However by default it requires manual configuration. As such adding a new client to the network would require the admin to update O(n<sup>2</sup>) client configurations each time they add a new client. [wg-dynamic](https://git.zx2c4.com/wg-dynamic/about/docs/idea.md) was a proposed WireGuard-native tool that would help with autoconfiguration, unfortunately development of this has gone stale.
 
 # ZeroTier
 ZeroTier markets proprietary tools, which are licensed under a Business Source License 1.1. While you do have access the source code you are not free to use it however you like. There is open-source software to replace their control server with your own.
