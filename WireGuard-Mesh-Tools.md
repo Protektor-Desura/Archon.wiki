@@ -5,8 +5,8 @@
 | Feature\Software | Open source | Free | Full Mesh | Auto conf | Devices | Supports Users | Allows full tunnel | Subnet Access | NAT traversal | Linux | Windows | MacOS | Android | iOS | OpenWRT | Custom DNS | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Vanilla WireGuard | :white_check_mark: | :white_check_mark: | :x: | :x: | Unlimited | :x: | :white_check_mark: | :white_check_mark: | :x: | :eight_pointed_black_star: | :eight_pointed_black_star: | :eight_pointed_black_star: | :eight_pointed_black_star: | :eight_pointed_black_star: | :eight_pointed_black_star: | :white_check_mark: | https://www.wireguard.com/repositories/ |
-| Tailscale | :white_check_mark:[:exclamation:<sup>0<sup>](#tsexplain1) | :x::free: | :white_check_mark: | :white_check_mark: | Unlimited :two::zero: | :white_check_mark: :one: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :globe_with_meridians: | :globe_with_meridians::lock_with_ink_pen: | :globe_with_meridians::lock_with_ink_pen: | :globe_with_meridians::lock_with_ink_pen: | :globe_with_meridians::lock_with_ink_pen: | :white_check_mark: | :white_check_mark: | https://github.com/tailscale/tailscale |
-| Headscale | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | Unlimited | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :globe_with_meridians: | :globe_with_meridians: | :globe_with_meridians: | :x: | :x: | :white_check_mark: | :white_check_mark: | https://github.com/juanfont/headscale |
+| Tailscale | :white_check_mark:[:exclamation:<sup>0<sup>](#tsexplain1) | :x::free: | :white_check_mark: | :white_check_mark: | Unlimited :two::zero: | :white_check_mark: :one: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :globe_with_meridians: | :globe_with_meridians::closed_lock_with_key: | :globe_with_meridians::closed_lock_with_key: | :globe_with_meridians: | :globe_with_meridians::closed_lock_with_key: | :white_check_mark: | :white_check_mark: | https://github.com/tailscale/tailscale |
+| Headscale | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | Unlimited | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :globe_with_meridians: | :globe_with_meridians: | :globe_with_meridians: | [:globe_with_meridians:<sup>2</sup>](#anexplain1) | :x: | :white_check_mark: | :white_check_mark: | https://github.com/juanfont/headscale |
 | Netmaker | :white_check_mark:[:exclamation:<sup>1<sup>](#nmexplain1) | :white_check_mark: | :white_check_mark: | :white_check_mark: | Unlimited | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :globe_with_meridians: | :globe_with_meridians: | :globe_with_meridians: | :eight_pointed_black_star::snowflake: | :eight_pointed_black_star::snowflake: | :white_check_mark: | :white_check_mark: | https://github.com/gravitl/netmaker |
 | WGSD | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | Unlimited | :x: | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: | https://github.com/jwhited/wgsd |
 | Innernet | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | Unlimited | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: | :x: | :x: | :x: |  | https://github.com/tonarino/innernet |
@@ -15,13 +15,14 @@
 | RAIT | :white_check_mark: | :white_check_mark: | :white_check_mark: |  | Unlimited |  | :white_check_mark: | :white_check_mark: |  | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: | https://gitlab.com/NickCao/RAIT |
 | Netbird | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | Unlimited | :white_check_mark: | :white_check_mark: |  | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :x: | :white_check_mark: | :soon: | https://github.com/netbirdio/netbird |
   
- <sup>0</sup><a name="tsexplain1">Tailscale's client code is open source. Tailscale's control server code is entirely closed source (It's a SaaS product).</a>  
- <sup>1</sup><a name="nmexplain1">Netmaker uses the SSPL license, which is not an "official" open source license occording to the OSI.</a>  
- 
+ <sup>0</sup><a name="tsexplain1">Tailscale's client code is open source. Tailscale's control server code is entirely closed source (It's a SaaS product). There is however an open source server for this. See Headscale, which some clients work with.</a>  
+ <sup>1</sup><a name="nmexplain1">Netmaker uses the [SSPL license](https://en.wikipedia.org/wiki/Server_Side_Public_License) (a modified version of [AGPL v3](https://en.wikipedia.org/wiki/GNU_Affero_General_Public_License)), which is not an "official" open source license occording to the OSI.</a>  
+ <sup>2</sup><a name="anexplain1">The Android client has been [updated](https://github.com/tailscale/tailscale-android/pull/45) to support open-source Headscale server.</a>
+
 ## Legend
 - :free: Has free tier
 - :three: Limited amount on free tier (e.g 3)
-- :lock_with_ink_pen: This software version is closed source
+- :closed_lock_with_key: This software is closed source
 - :credit_card: Paid version only
 - :globe_with_meridians: Client can join as member of the full mesh
 - :eight_pointed_black_star: Client can join as a 'spoke' off a node/gateway on the mesh
