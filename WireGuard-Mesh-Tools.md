@@ -11,8 +11,8 @@
 | WGSD | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | Unlimited | :x: | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: | https://github.com/jwhited/wgsd |
 | Innernet | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | Unlimited | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: | :x: | :x: | :x: |  | https://github.com/tonarino/innernet |
 | Wesher | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | Unlimited | :x: |  |  |  | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: | https://github.com/costela/wesher |
-| VxWireguard |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | https://github.com/m13253/VxWireguard-Generator |
-| RAIT |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | https://gitlab.com/NickCao/RAIT |
+| VxWireguard | :white_check_mark: | :white_check_mark: | :white_check_mark: |  | Unlimited |  | :white_check_mark: | :white_check_mark: |  | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: | https://github.com/m13253/VxWireguard-Generator |
+| RAIT | :white_check_mark: | :white_check_mark: | :white_check_mark: |  | Unlimited |  | :white_check_mark: | :white_check_mark: |  | :white_check_mark: | :x: | :x: | :x: | :x: | :x: | :x: | https://gitlab.com/NickCao/RAIT |
 | Netbird | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | Unlimited | :white_check_mark: | :white_check_mark: |  | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :x: | :white_check_mark: | :soon: | https://github.com/netbirdio/netbird |
   
  <sup>0</sup><a name="tsexplain1">Tailscale's client code is open source. Tailscale's control server code is entirely closed source (It's a SaaS product).</a>  
