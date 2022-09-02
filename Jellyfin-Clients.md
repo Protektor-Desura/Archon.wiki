@@ -89,7 +89,7 @@ Smart TVs are televisions that have the capability to connect to the internet. T
 * [Chromecast](https://github.com/jellyfin/jellyfin-chromecast)
 
 ### LG WebOS
-* [LG WebOS](https://github.com/jellyfin/jellyfin-webos)
+* [LG WebOS](https://us.lgappstv.com/main/tvapp/detail?appId=1030579)
 
 ### Roku
 * [Jellyfin](https://channelstore.roku.com/details/cc5e559d08d9ec87c5f30dcebdeebc12/jellyfin)
