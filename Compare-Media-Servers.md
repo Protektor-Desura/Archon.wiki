@@ -1252,7 +1252,7 @@
 	</tr>
 	<tr>
 		<td><p>WebOS(LG TV)</p></td>
-		<td><p><a href="https://github.com/jellyfin/jellyfin-webos">Free/Not in Store</a></p></td>
+		<td><p><a href="https://us.lgappstv.com/main/tvapp/detail?appId=1030579">Free</a></p></td>
 		<td><p>No</p></td>
 		<td><p><a href="https://support.plex.tv/articles/204080173-which-smart-tv-models-are-supported/">Free</a></p></td>
 		<td><p><a href="https://emby.media/emby-for-lg-smart-tv.html">Free</a></p></td>
