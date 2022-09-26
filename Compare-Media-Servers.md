@@ -1092,7 +1092,7 @@
 		<td><p>AndroidTV</p></td>
 		<td><p><a href="https://play.google.com/store/apps/details?id=org.jellyfin.androidtv">Free</a></p></td>
 		<td><p><a href="https://play.google.com/store/apps/details?id=org.xbmc.kodi">Free</a></p></td>
-		<td><p><a href="https://play.google.com/store/apps/details?id=com.plexapp.android">$5 or Server License</a></p></td>
+		<td><p><a href="https://play.google.com/store/apps/details?id=com.plexapp.android">Free</a></p></td>
 		<td><p><a href="https://play.google.com/store/apps/details?id=tv.emby.embyatv">$5 or Server License</a></p></td>
 		<td><p><a href="https://getchannels.com/android/">Yes</a></p></td>
 		<td><p>No</p></td>
@@ -1101,7 +1101,7 @@
 		<td><p>AppleTV</p></td>
 		<td><p><a href="https://testflight.apple.com/join/WiN0G62Q">Free</a>, <a href="https://apps.apple.com/app/id1136220934">InFuse $.99/month, $9.99/yearly, or $74.99/lifetime</a>, <a href="https://apps.apple.com/us/app/mrmc/id1059536415">MrMC $6.99</a></p></td>
 		<td><p>Not in Apple Store</p></td>
-		<td><p><a href="https://apps.apple.com/us/app/plex-movies-tv-music-more/id383457673">$5 or Server License</a></p></td>
+		<td><p><a href="https://apps.apple.com/us/app/plex-movies-tv-music-more/id383457673">Free</a></p></td>
 		<td><p><a href="https://apps.apple.com/us/app/emby/id992180193">$5 or Server License</a></p></td>
 		<td><p><a href="https://getchannels.com/apple-tv/">Yes</a></p></td>
 		<td><p>No</p></td>
@@ -1110,7 +1110,7 @@
 		<td><p>FireTV</p></td>
 		<td><p><a href="https://www.amazon.com/gp/aw/d/B07TX7Z725">Free</a></p></td>
 		<td><p>Not in Amazon Store</p></td>
-		<td><p><a href="https://www.amazon.com/Plex-Inc/dp/B004Y1WCDE/">$5 or Server License</a></p></td>
+		<td><p><a href="https://www.amazon.com/Plex-Inc/dp/B004Y1WCDE/">Free</a></p></td>
 		<td><p><a href="https://www.amazon.com/Emby-for-Fire-TV/dp/B00VVJKTW8/">$5 or Server License</a></p></td>
 		<td><p><a href="https://getchannels.com/fire-tv/">Yes</a></p></td>
 		<td><p>No</p></td>
@@ -1209,7 +1209,7 @@
 		<td><p>SonyPlaystation 3</p></td>
 		<td><p>DLNA/WebBrowser</p></td>
 		<td><p>No</p></td>
-		<td><p><a href="https://support.plex.tv/articles/204075366-is-it-for-the-playstation-3-or-playstation-4/">$5 or Server License</a></p></td>
+		<td><p><a href="https://support.plex.tv/articles/202526943-plex-free-vs-paid/">Free</a></p></td>
 		<td><p>DLNA/WebBrowser</p></td>
 		<td><p>WebBrowser</p></td>
 		<td><p>WebBrowser</p></td>
@@ -1218,7 +1218,7 @@
 		<td><p>SonyPlaystation 4</p></td>
 		<td><p>DLNA/WebBrowser</p></td>
 		<td><p>No</p></td>
-		<td><p><a href="https://www.plex.tv/blog/plex-ps3-ps4-now-available-north-south-america/">$5 or Server License</a></p></td>
+		<td><p><a href="https://support.plex.tv/articles/202526943-plex-free-vs-paid/">Free</a></p></td>
 		<td><p>DLNA/WebBrowser</p></td>
 		<td><p>WebBrowser</p></td>
 		<td><p>WebBrowser</p></td>
@@ -1263,7 +1263,7 @@
 		<td><p>Windows</p></td>
 		<td><p><a href="https://github.com/jellyfin/jellyfin-media-player">Free</a></p></td>
 		<td><p><a href="https://kodi.tv/download/">Free</a></p></td>
-		<td><p><a href="https://www.plex.tv/media-server-downloads/#plex-app">$5or Server License</a></p></td>
+		<td><p><a href="https://support.plex.tv/articles/202526943-plex-free-vs-paid/">Free</a></p></td>
 		<td><p><a href="https://emby.media/emby-theater.html">$5or Server License</a></p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
@@ -1272,7 +1272,7 @@
 		<td><p>Xbox360</p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
-		<td><p><a href="https://www.plex.tv/blog/plex-xbox-one-xbox-360/">$5 or Server License</a></p></td>
+		<td><p><a href="https://support.plex.tv/articles/202526943-plex-free-vs-paid/">Free</a></p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
@@ -1281,7 +1281,7 @@
 		<td><p>XboxOne</p></td>
 		<td><p><a href="https://github.com/jellyfin/jellyfin-uwp">Free</a>, <a href="https://www.microsoft.com/en-us/p/videotape-a-modern-vlc-alternative/9nlvh2ll4p1z?cid=storebadge&amp;ocid=badge&amp;rtc=1&amp;activetab=pivot:overviewtab">Videotape/Free</a></p></td>
 		<td><p>No</p></td>
-		<td><p><a href="https://www.plex.tv/blog/plex-xbox-one-xbox-360/">$5 or Server License</a></p></td>
+		<td><p><a href="https://support.plex.tv/articles/202526943-plex-free-vs-paid/">Free</a></p></td>
 		<td><p><a href="https://www.microsoft.com/en-us/p/emby-theater/9nblggh4t70l?activetab=pivot:overviewtab">$5 or Server License</a></p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
