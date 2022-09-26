@@ -1164,7 +1164,7 @@
 		<td><p>MacOS</p></td>
 		<td><p><a href="https://github.com/jellyfin/jellyfin-media-player">Free</a></p></td>
 		<td><p><a href="https://kodi.tv/download/">Free</a></p></td>
-		<td><p>No</p></td>
+		<td><p><a href="https://support.plex.tv/articles/202526943-plex-free-vs-paid/">Free</a></p></td>
 		<td><p><a href="https://emby.media/emby-theater-macos.html">$5 or Server License</a></p></td>
 		<td><p>No</p></td>
 		<td><p>No</p></td>
