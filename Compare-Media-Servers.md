@@ -1279,7 +1279,7 @@
 	</tr>
 	<tr>
 		<td><p>XboxOne</p></td>
-		<td><p><a href="https://github.com/jellyfin/jellyfin-uwp">Free</a>, <a href="https://www.microsoft.com/en-us/p/videotape-a-modern-vlc-alternative/9nlvh2ll4p1z?cid=storebadge&amp;ocid=badge&amp;rtc=1&amp;activetab=pivot:overviewtab">Videotape/Free</a></p></td>
+		<td><p><a href="https://www.microsoft.com/en-us/p/jellyfin/9p2drtg62qf8?activetab=pivot:overviewtab">Free</a>, <a href="https://www.microsoft.com/en-us/p/videotape-a-modern-vlc-alternative/9nlvh2ll4p1z?cid=storebadge&amp;ocid=badge&amp;rtc=1&amp;activetab=pivot:overviewtab">Videotape/Free</a></p></td>
 		<td><p>No</p></td>
 		<td><p><a href="https://support.plex.tv/articles/202526943-plex-free-vs-paid/">Free</a></p></td>
 		<td><p><a href="https://www.microsoft.com/en-us/p/emby-theater/9nblggh4t70l?activetab=pivot:overviewtab">$5 or Server License</a></p></td>
