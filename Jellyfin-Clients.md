@@ -23,7 +23,7 @@ Game consoles are electronic devices that outputs a video signal or image to dis
 
 ### Microsoft
 * XBox 360 (Use DLNA or Web Browser)
-* XBox One [Jellyfin Client](https://github.com/jellyfin/jellyfin-uwp)
+* XBox One [Jellyfin Client](https://www.microsoft.com/en-us/p/jellyfin/9p2drtg62qf8?activetab=pivot:overviewtab)
 * XBox One [VideoTape](https://www.microsoft.com/en-us/p/videotape-a-modern-vlc-alternative/9nlvh2ll4p1z?cid=storebadge&ocid=badge&rtc=1#activetab=pivot:overviewtab)
 
 ### Nintendo
