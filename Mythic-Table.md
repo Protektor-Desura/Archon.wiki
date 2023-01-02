@@ -1,1 +1,0 @@
-A open-source virtual online tabletop for playing games with friends. This is done using [Mythic Table](https://www.mythictable.com/) and is open-source with full [source code](https://gitlab.com/mythicteam/mythictable) available.
