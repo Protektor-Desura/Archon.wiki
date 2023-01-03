@@ -1,6 +1,6 @@
-Streaming Game Server allows you to stream any Linux, Windows or retro console emulator to any device in home. It gives you the ability to play any game regardless of the capabilities of the device you are attempting to use to play games, since everything is processed on the server. This allows you to need less resources through out your home to play games that you enjoy by consolidating all resources in to a single home server. 
+Streaming Game Server allows you to stream any Linux, Windows or retro console emulator to any device in home. It gives you the ability to play any game regardless of the capabilities of the device you are attempting to use to play games, since everything is processed on the server. This allows you to need less resources throughout your home to play games that you enjoy by consolidating all resources into a single home server. 
 
-There are two options currently for streaming game servers to remote clients.
+There are two Linux options currently for streaming game servers to remote clients.
 
 ## AMD Link
 
