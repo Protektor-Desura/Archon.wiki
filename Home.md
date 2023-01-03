@@ -37,7 +37,7 @@ Anyone wondering why Jellyfin was chosen can look at this [[Compare Media Server
 * [[Jellyfin]]
 * [[NextCloud]]
 * [[Home Assistant]]
-* [[Streaming Game Server]]
+* [[Streaming Game Servers]]
 * [[Web Gaming Services]]
 * [[Grocy]]
 * [[Firefly III]]
