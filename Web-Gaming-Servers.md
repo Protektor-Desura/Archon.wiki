@@ -1,8 +1,9 @@
 These servers allow to play various games through your web browser & do not need special clients on your devices. A browser game is a [video game](https://en.wikipedia.org/wiki/Video_game) that is played via using a [web browser](https://en.wikipedia.org/wiki/Web_browser). They can be [single-player](https://en.wikipedia.org/wiki/Single-player) or [multiplayer](https://en.wikipedia.org/wiki/Multiplayer) games.
 
 ## Cards against Humanity
-[Massive Decks](https://github.com/Lattyware/massivedecks) is a free, open source comedy party game based on [Cards against Humanity](https://cardsagainsthumanity.com/). Play with friends! It has clients for PC, mobile & chromecast.
+[Massive Decks](https://md.rereadgames.com/#new) is a free, open source comedy party game based on [Cards against Humanity](https://cardsagainsthumanity.com/). Play with friends! It has clients for PC, mobile & chromecast.
 
+The open-source of the source code can be found [here](https://github.com/Lattyware/massivedecks) and the docker version [here](https://github.com/Lattyware/massivedecks).
 
 ## Diplomacy
 Diplomacy is a [strategic](https://en.wikipedia.org/wiki/Strategy_game) [board game](https://en.wikipedia.org/wiki/Board_game) created by [Allan B. Calhamer](https://en.wikipedia.org/wiki/Allan_B._Calhamer) in 1954 and released commercially in the [United States](https://en.wikipedia.org/wiki/United_States) in 1959. Its main distinctions from most [board wargames](https://en.wikipedia.org/wiki/Wargaming) are its negotiation phases (players spend much of their time forming and betraying alliances with other players and forming beneficial strategies) and the absence of dice and other game elements that produce random effects. Set in [Europe](https://en.wikipedia.org/wiki/Europe) in the years leading to the [Great War](https://en.wikipedia.org/wiki/World_War_I), Diplomacy is played by two to seven players, each controlling the armed forces of a major European power (or, with fewer players, multiple powers). Each player aims to move their few starting units and defeat those of others to win possession of a majority of strategic cities and provinces marked as "supply centers" on the map; these supply centers allow players who control them to produce more units. Following each round of player negotiations, each player can issue attack and support orders, which are then executed during the movement phase. A player takes control of a province when the number of provinces that are given orders to support the attacking province exceeds the number of provinces given orders to support the defending province.
@@ -12,7 +13,7 @@ The open-source of the source code can be found [here](https://github.com/kestas
 ## DOS
 DOSBox is a [free and open-source](https://en.wikipedia.org/wiki/Free_and_open-source_software) [emulator](https://en.wikipedia.org/wiki/Emulator) which runs software for [MS-DOS compatible](https://en.wikipedia.org/wiki/DOS) disk operating systems—primarily video games. It was first released in 2002, when DOS technology was becoming obsolete. Its adoption for running DOS games is widespread, with it being used in commercial re-releases of those games as well.
 
-You can find the docker version [here](https://github.com/theonemule/dos-game)
+The open-source of the source code can be found [here](https://sourceforge.net/projects/dosbox/) and the docker version [here](https://github.com/theonemule/dos-game)
 
 ## Emulators
 [Emulators](https://en.wikipedia.org/wiki/Emulator) allow you to recreate [old video game hardware](https://en.wikipedia.org/wiki/RetroArch), so you can run those old games on current hardware/systems. This allows you to use your browser to play these old games.
