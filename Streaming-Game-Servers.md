@@ -18,7 +18,7 @@ You can find the docker version here called [Games on Whales](https://github.com
 
 Intel is releasing new GPUs, the ARC line of GPUs. It is reported that Intel will offer a streaming game option called "[Project Endgame](https://www.intel.com/content/www/us/en/newsroom/news/intel-technology-roadmaps-milestones.html)".
 
-No server has been released yet.
+No server has been released yet. Most likely is going to end up being a service not a server.
 
 ## Steamlink
 
