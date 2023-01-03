@@ -1,4 +1,4 @@
-These servers allow to play various games through your browser & do not need special clients on your devices. 
+These servers allow to play various games through your web browser & do not need special clients on your devices. A browser game is a [video game](https://en.wikipedia.org/wiki/Video_game) that is played via using a [web browser](https://en.wikipedia.org/wiki/Web_browser). They can be [single-player](https://en.wikipedia.org/wiki/Single-player) or [multiplayer](https://en.wikipedia.org/wiki/Multiplayer) games.
 
 ## Cards against Humanity
 [Massive Decks](https://github.com/Lattyware/massivedecks) is a free, open source comedy party game based on [Cards against Humanity](https://cardsagainsthumanity.com/). Play with friends! It has clients for PC, mobile & chromecast.
@@ -38,4 +38,6 @@ OpenTTD is an open source simulation game based upon the popular Microprose game
 You can find the open-source code [here](https://github.com/OpenTTD/OpenTTD) and the docker version [here](https://github.com/ropenttd/docker_openttd).
 
 ## Virtual Online Tabletop
-A open-source virtual online tabletop for playing games with friends. This is done using [Mythic Table](https://www.mythictable.com/) and is open-source with full [source code](https://gitlab.com/mythicteam/mythictable) available.
+An open-source virtual online tabletop for playing games with friends using [Mythic Table](https://www.mythictable.com/).
+
+You can find the open-source code [here](https://gitlab.com/mythicteam/mythictable) and the docker version [here](https://gitlab.com/LeBlake/mythic-table-docker).
