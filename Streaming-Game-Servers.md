@@ -1,10 +1,12 @@
 Streaming Game Server allows you to stream any Linux, Windows or retro console emulator to any device in home. It gives you the ability to play any game regardless of the capabilities of the device you are attempting to use to play games, since everything is processed on the server. This allows you to need less resources through out your home to play games that you enjoy by consolidating all resources in to a single home server. 
 
-There are two options for streaming game servers.
+There are two options currently for streaming game servers to remote clients.
 
 ## AMD Link
 
-AMD offers there own version of game streaming with [AMD Link](https://www.amd.com/en/technologies/radeon-software-amdlink) but there is no Linux server yet.
+AMD offers there own version of game streaming with [AMD Link](https://www.amd.com/en/technologies/radeon-software-amdlink).
+
+No Linux server has been released yet.
 
 ## Nvidia Gamestream
 
@@ -15,6 +17,8 @@ You can find the docker version here called [Games on Whales](https://github.com
 ## Project Endgame
 
 Intel is releasing new GPUs, the ARC line of GPUs. It is reported that Intel will offer a streaming game option called "[Project Endgame](https://www.intel.com/content/www/us/en/newsroom/news/intel-technology-roadmaps-milestones.html)".
+
+No server has been released yet.
 
 ## Steamlink
 
