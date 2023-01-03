@@ -1,6 +1,12 @@
 ## Cards against Humanity
 [Massive Decks](https://github.com/Lattyware/massivedecks) is a free, open source comedy party game based on [Cards against Humanity](https://cardsagainsthumanity.com/). Play with friends! It has clients for PC, mobile & chromecast.
 
+
+## Diplomacy
+Diplomacy is a [strategic](https://en.wikipedia.org/wiki/Strategy_game) [board game](https://en.wikipedia.org/wiki/Board_game) created by [Allan B. Calhamer](https://en.wikipedia.org/wiki/Allan_B._Calhamer) in 1954 and released commercially in the [United States](https://en.wikipedia.org/wiki/United_States) in 1959. Its main distinctions from most [board wargames](https://en.wikipedia.org/wiki/Wargaming) are its negotiation phases (players spend much of their time forming and betraying alliances with other players and forming beneficial strategies) and the absence of dice and other game elements that produce random effects. Set in [Europe](https://en.wikipedia.org/wiki/Europe) in the years leading to the [Great War](https://en.wikipedia.org/wiki/World_War_I), Diplomacy is played by two to seven players, each controlling the armed forces of a major European power (or, with fewer players, multiple powers). Each player aims to move their few starting units and defeat those of others to win possession of a majority of strategic cities and provinces marked as "supply centers" on the map; these supply centers allow players who control them to produce more units. Following each round of player negotiations, each player can issue attack and support orders, which are then executed during the movement phase. A player takes control of a province when the number of provinces that are given orders to support the attacking province exceeds the number of provinces given orders to support the defending province.
+
+The open-source of the source code can be found [here](https://github.com/kestasjk/webDiplomacy) and the docker version [here](https://github.com/adamlerer/webDiplomacy-dev-docker).
+
 ## Legend of the Red Dragon
 Legend of the Green Dragon (LotGD) is a text-based RPG originally developed by Eric Stevens and JT Traub, directly based on Seth Able's "Legend of the Red Dragon" (LoRD). This is an open source version of the game "Legend of the Red Dragon". You can find the source code [here](https://github.com/stephenKise/Legend-of-the-Green-Dragon) and the docker version [here](https://github.com/Kizaing/LotGDocker).
 
