@@ -7,6 +7,16 @@ Diplomacy is a [strategic](https://en.wikipedia.org/wiki/Strategy_game) [board g
 
 The open-source of the source code can be found [here](https://github.com/kestasjk/webDiplomacy) and the docker version [here](https://github.com/adamlerer/webDiplomacy-dev-docker).
 
+## DOS
+DOSBox is a [free and open-source](https://en.wikipedia.org/wiki/Free_and_open-source_software) [emulator](https://en.wikipedia.org/wiki/Emulator) which runs software for [MS-DOS compatible](https://en.wikipedia.org/wiki/DOS) disk operating systems—primarily video games.[[5]](https://en.wikipedia.org/wiki/DOSBox#cite_note-5) It was first released in 2002, when DOS technology was becoming obsolete. Its adoption for running DOS games is widespread, with it being used in commercial re-releases of those games as well.
+
+You can find the docker version [here](https://github.com/theonemule/dos-game)
+
+## Emulators
+[Emulators](https://en.wikipedia.org/wiki/Emulator) allow you to recreate [old video game hardware](https://en.wikipedia.org/wiki/RetroArch), so you can run those old games on current hardware/systems. This allows you to use your browser to play these old games.
+
+You can find the docker version [here](https://github.com/linuxserver/docker-emulatorjs).
+
 ## Legend of the Red Dragon
 Legend of the Green Dragon (LotGD) is a text-based RPG originally developed by Eric Stevens and JT Traub, directly based on Seth Able's "Legend of the Red Dragon" (LoRD). This is an open source version of the game "Legend of the Red Dragon". You can find the source code [here](https://github.com/stephenKise/Legend-of-the-Green-Dragon) and the docker version [here](https://github.com/Kizaing/LotGDocker).
 
