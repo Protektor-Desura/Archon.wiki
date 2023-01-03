@@ -10,7 +10,7 @@ AMD offers there own version of game streaming with [AMD Link](https://www.amd.c
 
 Stream games running on Docker with hardware acceleration and low latency using [Sunshine](https://github.com/loki-47-6F-64/sunshine). Sunshine is the Linux version of the [Moonlight](https://moonlight-stream.org/) server which uses the [Nvidia Gamestream](https://www.nvidia.com/en-us/shield/support/shield-tv/gamestream/) protocol. There is a new fork of [Sunshine](https://github.com/SunshineStream/Sunshine).
 
-You can find the docker version called [Games on Whales](https://github.com/games-on-whales/gow).
+You can find the docker version here called [Games on Whales](https://github.com/games-on-whales/gow).
 
 ## Project Endgame
 
