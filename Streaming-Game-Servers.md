@@ -10,7 +10,7 @@ No Linux server has been released yet.
 
 ## Nvidia Gamestream
 
-Stream games running on Docker with hardware acceleration and low latency using [Sunshine](https://github.com/loki-47-6F-64/sunshine). Sunshine is the Linux version of the [Moonlight](https://moonlight-stream.org/) server which uses the [Nvidia Gamestream](https://www.nvidia.com/en-us/shield/support/shield-tv/gamestream/) protocol. There is a new fork of [Sunshine](https://github.com/SunshineStream/Sunshine).
+Stream games running on Docker with hardware acceleration and low latency using [Sunshine](https://github.com/loki-47-6F-64/sunshine). Sunshine is the Linux version of the [Moonlight](https://moonlight-stream.org/) server which uses the [Nvidia Gamestream](https://www.nvidia.com/en-us/shield/support/shield-tv/gamestream/) protocol. There is a new fork of [Sunshine](https://github.com/SunshineStream/Sunshine). You will need to download one of the [[Moonlight Clients]] for your device in order to stream games from your server.
 
 You can find the docker version here called [Games on Whales](https://github.com/games-on-whales/gow).
 
@@ -22,6 +22,6 @@ No server has been released yet.
 
 ## Steamlink
 
-Stream games running on Docker with hardware acceleration and low latency using [Steam Link](https://store.steampowered.com/app/353380/Steam_Link/) protocol. You will need to download one of the [clients](https://store.steampowered.com/remoteplay) for your device in order to stream games from your server.
+Stream games running on Docker with hardware acceleration and low latency using [Steam Link](https://store.steampowered.com/app/353380/Steam_Link/) protocol. You will need to download one of the [[Steam Link Clients]] for your device in order to stream games from your server.
 
 You can find the docker [here](https://github.com/Steam-Headless/docker-steam-headless)
