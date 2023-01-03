@@ -81,7 +81,7 @@ Smart TVs are televisions that have the capability to connect to the internet. T
 * [MrMC](https://play.google.com/store/apps/details?id=tv.mrmc.mrmc) **Commercial**
 
 ### Apple TV
-* [Jellyfin TV](https://testflight.apple.com/join/WiN0G62Q)
+* [Jellyfin TV](https://apps.apple.com/us/app/swiftfin/id1604098728)
 * [Infuse](https://apps.apple.com/app/id1136220934?mt=8) **Commercial**
 * [MrMC](https://itunes.apple.com/us/app/mrmc/id1059536415?mt=8) **Commercial**
 
