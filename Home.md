@@ -22,26 +22,25 @@ Anyone wondering why Jellyfin was chosen can look at this [[Compare Media Server
 * Stream video games
 
 ## Hardware
-* [[Server]]
-* [[Network]]
 * [[Home Automation]]
+* [[Network]]
+* [[Server]]
 * [[TV Streaming Devices]]
 
 ## Security
-* Routing
 * LAN Layout
-* Reverse Proxy (Nxgin)
+* Routing
 * VPN (Tailscale/Wireguard/ZeroTier)
 
 ## Main Software
-* [[Jellyfin]]
-* [[NextCloud]]
-* [[Home Assistant]]
-* [[Streaming Game Servers]]
-* [[Web Gaming Servers]]
-* [[Grocy]]
 * [[Firefly III]]
 * [[FreePBX]]
+* [[Grocy]]
+* [[Home Assistant]]
+* [[Jellyfin]]
+* [[NextCloud]]
+* [[Streaming Game Servers]]
+* [[Web Gaming Servers]]
 
 ## Support Software
 * [[AMD]] (Automated Music Download)
@@ -61,8 +60,6 @@ Anyone wondering why Jellyfin was chosen can look at this [[Compare Media Server
 * Lidarr
 * [[Media Cleaner]]
 * Mylar3
-* Nginx
-* Nginx Proxy Manager
 * nzbget
 * Ombi
 * Podgrab
