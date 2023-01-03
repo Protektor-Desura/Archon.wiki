@@ -1,3 +1,5 @@
+These servers allow to play various games through your browser & do not need special clients on your devices. 
+
 ## Cards against Humanity
 [Massive Decks](https://github.com/Lattyware/massivedecks) is a free, open source comedy party game based on [Cards against Humanity](https://cardsagainsthumanity.com/). Play with friends! It has clients for PC, mobile & chromecast.
 
