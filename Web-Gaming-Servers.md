@@ -21,11 +21,6 @@ DOSBox is a [free and open-source](https://en.wikipedia.org/wiki/Free_and_open-s
 
 The open-source of the source code can be found [here](https://sourceforge.net/projects/dosbox/) and the docker version [here](https://github.com/theonemule/dos-game)
 
-## Emulators
-[Emulators](https://en.wikipedia.org/wiki/Emulator) allow you to recreate [old video game hardware](https://en.wikipedia.org/wiki/RetroArch), so you can run those old games on current hardware/systems. This allows you to use your browser to play these old games.
-
-You can find the docker version [here](https://github.com/linuxserver/docker-emulatorjs).
-
 ## Legend of the Red Dragon
 Legend of the Green Dragon (LotGD) is a text-based RPG originally developed by Eric Stevens and JT Traub, directly based on Seth Able's "Legend of the Red Dragon" (LoRD). This is an open source version of the game "Legend of the Red Dragon". You can find the source code [here](https://github.com/stephenKise/Legend-of-the-Green-Dragon) and the docker version [here](https://github.com/Kizaing/LotGDocker).
 
