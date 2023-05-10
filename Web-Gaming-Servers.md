@@ -35,7 +35,7 @@ The open-source of the source code can be found [here](https://github.com/benjam
 You can find the open-source [BlackNova Traders](https://sourceforge.net/projects/blacknova/) source code and the docker version [here](https://github.com/RPTST/docker-BlackNovaTraders).
 
 ## Transport Tycoon Deluxe
-OpenTTD is an open source simulation game based upon the popular Microprose game "Transport Tycoon Deluxe", written by Chris Sawyer. It attempts to mimic the original game as closely as possible while extending it with new features.
+OpenTTD is an open source simulation game based upon the popular Microprose game "[Transport Tycoon Deluxe](https://en.wikipedia.org/wiki/Transport_Tycoon)", written by Chris Sawyer. It attempts to mimic the original game as closely as possible while extending it with new features.
 
 You can find the open-source code [here](https://github.com/OpenTTD/OpenTTD) and the docker version [here](https://github.com/ropenttd/docker_openttd).
 
