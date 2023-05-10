@@ -1,5 +1,11 @@
 These servers allow to play various games through your web browser & do not need special clients on your devices. A browser game is a [video game](https://en.wikipedia.org/wiki/Video_game) that is played via using a [web browser](https://en.wikipedia.org/wiki/Web_browser). They can be [single-player](https://en.wikipedia.org/wiki/Single-player) or [multiplayer](https://en.wikipedia.org/wiki/Multiplayer) games.
 
+## EmulatorJS
+[Emulatorjs](https://github.com/linuxserver/emulatorjs) - In browser web based emulation portable to nearly any device for many retro consoles. A mix of emulators is used between Libretro and EmulatorJS. There is a [Docker](https://hub.docker.com/r/linuxserver/emulatorjs) version to make it easier to setup and run. The [source-code](https://github.com/linuxserver/docker-emulatorjs) is available for review. You can read the [documentation](https://docs.linuxserver.io/images/docker-emulatorjs) for more information.
+
+## WebRcade
+[WebRcade](https://www.webrcade.com/) - A responsive browser-based gaming powered by feeds. Games natively execute within the browser across a wide variety of platforms as directed by cloud-based gaming feeds. You can review the [source-code](https://github.com/webrcade/webrcade) to see how everything works. You can read the [documentation](https://docs.webrcade.com/) for more information. There is a [docker](https://hub.docker.com/r/webrcade/webrcade) version to make setup & running it easier.
+
 ## Cards against Humanity
 [Massive Decks](https://md.rereadgames.com/#new) is a free, open source comedy party game based on [Cards against Humanity](https://cardsagainsthumanity.com/). Play with friends! It has clients for PC, mobile & chromecast.
 
